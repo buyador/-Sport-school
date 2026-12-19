@@ -1,0 +1,7494 @@
+@font-face {
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url(fonts/oswald-semibold.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url(fonts/oswald-bold.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'PT Mono';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(fonts/pt-mono.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'PT Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(fonts/pt-sans.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'PT Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url(fonts/pt-sans-bold.ttf) format('truetype');
+}
+
+body {
+    margin: 0;
+    background-color: #f9f9ff;
+    font-family: 'PT Sans';
+    font-size: 16px;
+}
+
+.komp, .mobil {
+    margin: auto;
+}
+
+.komp {
+    max-width: 1920px;
+}
+
+.mobil {
+    max-width: 420px;
+}
+
+p, h1, h2, a, input, select, button {
+    margin: 0;
+    padding: 0;
+    font-weight: 400;
+    text-decoration: none;
+    border: none;
+    background: none;
+    font-family: 'PT Sans';
+    text-align: left;
+}
+
+button, select {
+    cursor: pointer;
+}
+
+.ryad {
+    display: flex;
+}
+
+header, footer, section, .blok {
+    display: flex;
+    flex-direction: column;
+}
+
+.mobil {
+    display: none;
+}
+
+a, button, input, select {
+    position: relative;
+    z-index: 1;
+}
+
+/* Общие стили */
+
+.kontakty {
+    height: 20px;
+    margin-top: 8px;
+}
+
+.adres {
+    width: 12.089%;
+    height: 20px;
+    margin-left: 15%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.telefon {
+    width: 8.229%;
+    height: 20px;
+    margin-left: 0.729%;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.znak-info {
+    width: 0.833%;
+    height: 16px;
+    margin-left: 35.254%;
+    margin-top: 2px;
+}
+
+.ssylka-info {
+    width: 13.226%;
+    height: 16px;
+    margin-left: 0.208%;
+    margin-top: 2px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #f9f9ff;
+}
+
+.polosa-adresa {
+    height: 37px;
+    background-color: #161c28;
+    box-shadow: inset 0 -1px rgba(113,119,134,0.3);
+}
+
+.stroka-menu {
+    height: 44.5px;
+    margin-top: 17.5px;
+}
+
+.znak-logo {
+    width: 60.05%;
+    height: 24px;
+    margin-left: 20%;
+    margin-top: 8px;
+}
+
+.logo {
+    width: 2.083%;
+    height: 40px;
+    margin-left: 15%;
+    margin-top: 2.5px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.shkola {
+    width: 8.824%;
+    height: 25px;
+    margin-left: 0.833%;
+    font-family: 'Oswald';
+    font-size: 125%;
+    font-weight: 700;
+    line-height: 25px;
+    color: #f9f9ff;
+}
+
+.ryad-zapisi {
+    height: 20px;
+    margin-top: 12px;
+}
+
+.tekst-zapisi {
+    width: 68.472%;
+    height: 20px;
+    margin-left: 11.182%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.strelka {
+    width: 8.386%;
+    height: 18px;
+    margin-left: 0.779%;
+    margin-top: 1px;
+}
+
+.knopka-zapisi {
+    width: 11.179%;
+    height: 44px;
+    margin-left: 47.08%;
+    margin-top: 0.5px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.ssylki {
+    height: 20px;
+    margin-top: -32px;
+}
+
+.k-sekciyam {
+    width: 2.747%;
+    height: 20px;
+    margin-left: 36.298%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.k-raspisaniyu {
+    width: 4.278%;
+    height: 20px;
+    margin-left: 1.042%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.o-shkole {
+    width: 3.183%;
+    height: 20px;
+    margin-left: 1.042%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.k-nagradam {
+    width: 4.512%;
+    height: 20px;
+    margin-left: 1.042%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.k-novostyam {
+    width: 3.11%;
+    height: 20px;
+    margin-left: 1.042%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.k-kontaktam {
+    width: 3.562%;
+    height: 20px;
+    margin-left: 1.042%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.rayon {
+    width: 12.051%;
+    height: 20px;
+    margin-left: 17.917%;
+    margin-top: -7.5px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.menu {
+    height: 81px;
+    background-color: #161c28;
+    box-shadow: inset 0 -1px rgba(113,119,134,0.2);
+}
+
+.poloska-1 {
+    height: 20px;
+    margin-top: 16px;
+}
+
+.poloska-2 {
+    height: 20px;
+    margin-top: 4px;
+}
+
+.zag-boks {
+    width: 13.632%;
+    height: 34px;
+    margin-left: 5.787%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.metka-zala-1 {
+    width: 89.27%;
+    height: 16px;
+    margin-left: 7.287%;
+    margin-top: 4px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.znachok-zala-1 {
+    width: 25.412%;
+    height: 24px;
+    margin-left: 49.382%;
+    margin-top: 5px;
+    background-color: #e8eeff;
+    border-radius: 4px;
+}
+
+.gruppa-1 {
+    width: 92.405%;
+    height: 20px;
+    margin-left: 5.787%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #414754;
+}
+
+.vremya {
+    width: 92.405%;
+    height: 20px;
+    margin-left: 5.787%;
+    margin-top: 4px;
+    font-size: 87.5%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #414754;
+}
+
+.zapisatsya-1 {
+    width: 73.81%;
+    height: 20px;
+    margin-left: 14.966%;
+    margin-top: 8px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.knopka-1 {
+    width: 24.863%;
+    height: 36px;
+    margin-left: 69.556%;
+    margin-top: 9px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.grafik {
+    width: 19.1%;
+    height: 20px;
+    margin-left: 5.581%;
+    margin-top: -28px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.poloska-3 {
+    height: 34px;
+    margin-top: 24px;
+}
+
+.zag-borba {
+    width: 44.785%;
+    height: 34px;
+    margin-left: 5.787%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.znachok-zala-2 {
+    width: 25.412%;
+    height: 24px;
+    margin-left: 18.229%;
+    margin-top: 5px;
+    background-color: #e8eeff;
+    border-radius: 4px;
+}
+
+.niz-karty-2 {
+    width: 99.537%;
+    height: 69px;
+    margin-left: 0.231%;
+    margin-top: 24px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.zag-sambo {
+    width: 17.241%;
+    height: 34px;
+    margin-left: 5.787%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.znachok-zala-3 {
+    width: 25.412%;
+    height: 24px;
+    margin-left: 45.773%;
+    margin-top: 5px;
+    background-color: #e8eeff;
+    border-radius: 4px;
+}
+
+.zag-voleybol {
+    width: 27.388%;
+    height: 34px;
+    margin-left: 5.787%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.metka-zala-2 {
+    width: 85.736%;
+    height: 16px;
+    margin-left: 9.509%;
+    margin-top: 4px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.znachok-zala-4 {
+    width: 19.475%;
+    height: 24px;
+    margin-left: 41.564%;
+    margin-top: 5px;
+    background-color: #e8eeff;
+    border-radius: 4px;
+}
+
+.zag-futbol {
+    width: 20.75%;
+    height: 34px;
+    margin-left: 5.787%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.zag-basketbol {
+    width: 29.008%;
+    height: 34px;
+    margin-left: 5.787%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.znachok-zala-6 {
+    width: 19.475%;
+    height: 24px;
+    margin-left: 39.943%;
+    margin-top: 5px;
+    background-color: #e8eeff;
+    border-radius: 4px;
+}
+
+.sport-1 {
+    width: 2.699%;
+    height: 24px;
+    margin-left: 1.86%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.poloska-4 {
+    height: 34px;
+    margin-top: 33px;
+}
+
+.ryad-novosti {
+    height: 24px;
+    margin-top: 24px;
+}
+
+.poloska-5 {
+    height: 24px;
+    margin-top: 9px;
+}
+
+.niz-nazvanie {
+    width: 23.222%;
+    height: 68px;
+    margin-left: 15%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #f9f9ff;
+}
+
+.razdely-1 {
+    width: 23.222%;
+    height: 20px;
+    margin-left: 0.667%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.svedeniya {
+    width: 92.254%;
+    height: 24px;
+    margin-left: 5.859%;
+    margin-top: 25px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #f9f9ff;
+}
+
+.otkryt {
+    width: 50.731%;
+    height: 20px;
+    margin-left: 5.859%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.strela-3 {
+    width: 4.219%;
+    height: 18px;
+    margin-left: -1.249%;
+    margin-top: 1px;
+}
+
+.niz-grafik-1 {
+    width: 3.923%;
+    height: 20px;
+    margin-left: 38.889%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-zapis-1 {
+    width: 5.558%;
+    height: 20px;
+    margin-left: 7.396%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.ryad-adresa {
+    height: 40px;
+    margin-top: 8px;
+}
+
+.niz-adres-1 {
+    width: 23.222%;
+    height: 40px;
+    margin-left: 15%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-shkola {
+    width: 2.903%;
+    height: 20px;
+    margin-left: 0.667%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-nagrady {
+    width: 4.06%;
+    height: 20px;
+    margin-left: 8.417%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.ryad-ssylok {
+    height: 20px;
+    margin-top: -12px;
+}
+
+.niz-novosti {
+    width: 2.85%;
+    height: 20px;
+    margin-left: 38.889%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-kontakty-1 {
+    width: 3.163%;
+    height: 20px;
+    margin-left: 8.469%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-tel-1 {
+    width: 23.222%;
+    height: 20px;
+    margin-left: 15%;
+    margin-top: 8px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.ryad-logo {
+    height: 40px;
+    margin-top: 16px;
+}
+
+.znak-shkoly {
+    width: 55.556%;
+    height: 20px;
+    margin-left: 22.222%;
+    margin-top: 8px;
+}
+
+.fon-logo {
+    width: 8.571%;
+    height: 36px;
+    margin-left: 3.81%;
+    margin-top: 2px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.shkola-mob {
+    width: 34.655%;
+    height: 20px;
+    margin-left: 1.905%;
+    margin-top: 2px;
+    font-family: 'Oswald';
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.zapis-mob {
+    width: 60.046%;
+    height: 16px;
+    margin-left: 22.831%;
+    margin-top: 8px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #ffffff;
+}
+
+.knopka-4 {
+    width: 16.686%;
+    height: 32px;
+    margin-left: 19.136%;
+    margin-top: 4px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.burger {
+    width: 55%;
+    height: 22px;
+    margin-left: 22.5%;
+    margin-top: 9px;
+    background-image: url(images/icon8.svg);
+    background-size: 100% 100%;
+}
+
+.fon-menu {
+    width: 9.524%;
+    height: 40px;
+    margin-left: 1.905%;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px rgba(249,249,255,0.3);
+}
+
+.selo {
+    width: 33.166%;
+    height: 16px;
+    margin-left: 14.286%;
+    margin-top: -18px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #f9f9ff;
+}
+
+.shapka-1 {
+    height: 72px;
+    background-color: #161c28;
+}
+
+.knopka-vybor {
+    width: 92.381%;
+    height: 48px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.zag-boks-mob {
+    width: 15.178%;
+    height: 34px;
+    margin-left: 4.381%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.znachok-zala-7 {
+    width: 28.294%;
+    height: 24px;
+    margin-left: 47.765%;
+    margin-top: 5px;
+    background-color: #e8eeff;
+    border-radius: 4px;
+}
+
+.gruppa-2 {
+    width: 95.343%;
+    height: 20px;
+    margin-left: 4.381%;
+    margin-top: 8px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.knopka-5 {
+    width: 91.237%;
+    height: 40px;
+    margin-left: 4.381%;
+    margin-top: 8px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.kartochka-5 {
+    width: 92.381%;
+    height: 304px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.zag-borba-mob {
+    width: 49.864%;
+    height: 34px;
+    margin-left: 4.381%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.znachok-zala-8 {
+    width: 28.294%;
+    height: 24px;
+    margin-left: 13.08%;
+    margin-top: 5px;
+    background-color: #e8eeff;
+    border-radius: 4px;
+}
+
+.mestnoe-2 {
+    width: 96.19%;
+    height: 20px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #904d00;
+}
+
+.niz-imya-1 {
+    width: 96.19%;
+    height: 28px;
+    margin-left: 3.81%;
+    margin-top: 32px;
+    font-family: 'Oswald';
+    font-size: 125%;
+    font-weight: 700;
+    line-height: 28px;
+    color: #f9f9ff;
+}
+
+.niz-adres-2 {
+    width: 96.19%;
+    height: 20px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-info-1 {
+    width: 96.19%;
+    height: 20px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.zag-stranicy {
+    width: 96.19%;
+    height: 36px;
+    margin-left: 3.81%;
+    margin-top: 24px;
+    font-family: 'Oswald';
+    font-size: 200%;
+    font-weight: 700;
+    line-height: 36px;
+    color: #161c28;
+}
+
+.ramka-1 {
+    width: 34.167%;
+    height: 410px;
+    margin-left: 50.833%;
+    margin-top: 64px;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px rgba(113,119,134,0.3);
+}
+
+.vse-sekcii {
+    width: 35.704%;
+    height: 16px;
+    margin-left: 15%;
+    margin-top: -352px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #f9f9ff;
+}
+
+.zag-sport {
+    width: 35.704%;
+    height: 68px;
+    margin-left: 15%;
+    margin-top: 24px;
+    font-family: 'Oswald';
+    font-size: 400%;
+    font-weight: 700;
+    line-height: 68px;
+    color: #f9f9ff;
+}
+
+.ryad-knopok-3 {
+    height: 54px;
+    margin-top: 24px;
+}
+
+.vse-zanyatiya {
+    width: 34.946%;
+    height: 20px;
+    margin-left: 13.567%;
+    margin-top: 17px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.knopka-chasy-2 {
+    width: 12.668%;
+    height: 54px;
+    margin-left: 0.833%;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px rgba(249,249,255,0.4);
+}
+
+.shapka-sporta {
+    height: 539px;
+    background-color: #161c28;
+    box-shadow: inset 0 -1px rgba(113,119,134,0.2);
+}
+
+.ryad-trenerov {
+    height: 204px;
+    margin-top: 64px;
+}
+
+.zag-trenery {
+    width: 95.551%;
+    height: 34px;
+    margin-left: 4.282%;
+    margin-top: 33px;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.pro-trenera-1 {
+    width: 95.551%;
+    height: 24px;
+    margin-left: 4.282%;
+    margin-top: 16px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #414754;
+}
+
+.trenery-1 {
+    width: 40.139%;
+    height: 140px;
+    margin-left: 15%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.zag-bloka {
+    width: 91.759%;
+    height: 34px;
+    margin-left: 6.096%;
+    margin-top: 33px;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.nazvanie-zala {
+    width: 91.759%;
+    height: 24px;
+    margin-left: 6.096%;
+    margin-top: 16px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.adres-zala {
+    width: 91.759%;
+    height: 48px;
+    margin-left: 6.096%;
+    margin-top: 16px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.mesto-trenirovok {
+    width: 28.194%;
+    height: 204px;
+    margin-left: 1.667%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.zag-zanyatiya {
+    width: 31.582%;
+    height: 34px;
+    margin-left: 4.282%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.k-grafiku-1 {
+    width: 23.308%;
+    height: 20px;
+    margin-left: 37.55%;
+    margin-top: 7px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.mestnoe-5 {
+    width: 95.551%;
+    height: 20px;
+    margin-left: 4.282%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #904d00;
+}
+
+.den-1 {
+    width: 13.885%;
+    height: 24px;
+    margin-left: 2.412%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.chasy-6 {
+    width: 13.704%;
+    height: 20px;
+    margin-left: 68.176%;
+    margin-top: 2px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.den-2 {
+    width: 6.626%;
+    height: 24px;
+    margin-left: 2.277%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.chasy-7 {
+    width: 13.743%;
+    height: 20px;
+    margin-left: 75.668%;
+    margin-top: 2px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.stroka-4 {
+    width: 99.716%;
+    height: 41px;
+    margin-left: 0.142%;
+    margin-top: 8px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.den-3 {
+    width: 8.989%;
+    height: 24px;
+    margin-left: 2.277%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.chasy-8 {
+    width: 13.743%;
+    height: 20px;
+    margin-left: 73.306%;
+    margin-top: 2px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.stroka-5 {
+    width: 99.716%;
+    height: 41px;
+    margin-left: 0.142%;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.tablica-2 {
+    width: 91.436%;
+    height: 124px;
+    margin-left: 4.282%;
+    margin-top: 16px;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.blok-grafika-3 {
+    width: 40.139%;
+    height: 276px;
+    margin-left: 15%;
+    margin-top: -32px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.vozrast-1 {
+    width: 91.759%;
+    height: 24px;
+    margin-left: 6.096%;
+    margin-top: 16px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.trebovaniya {
+    width: 91.759%;
+    height: 24px;
+    margin-left: 6.096%;
+    margin-top: 8px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.ryad-telefona {
+    height: 25px;
+    margin-top: 8px;
+}
+
+.priemnaya {
+    width: 29.46%;
+    height: 24px;
+    margin-left: 6.096%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.nomer-1 {
+    width: 33.36%;
+    height: 24px;
+    margin-left: -1.269%;
+    margin-top: 1px;
+    font-family: 'PT Mono';
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.knopka-10 {
+    width: 87.808%;
+    height: 52px;
+    margin-left: 6.096%;
+    margin-top: 16px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.blok-priema-1 {
+    width: 28.194%;
+    height: 273px;
+    margin-left: 56.806%;
+    margin-top: -220px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.drugie {
+    width: 96.756%;
+    height: 24px;
+    margin-left: 3.244%;
+    margin-top: 25px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.ryad-sekciy {
+    height: 26px;
+    margin-top: 8px;
+}
+
+.vid-2 {
+    width: 65.843%;
+    height: 16px;
+    margin-left: 19.356%;
+    margin-top: 5px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.ssylka-sport-2 {
+    width: 11.397%;
+    height: 26px;
+    margin-left: 1.038%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.vid-3 {
+    width: 56.553%;
+    height: 16px;
+    margin-left: 24.62%;
+    margin-top: 5px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.ssylka-sport-3 {
+    width: 8.96%;
+    height: 26px;
+    margin-left: 1.038%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.vid-4 {
+    width: 60.207%;
+    height: 16px;
+    margin-left: 22.549%;
+    margin-top: 5px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.ssylka-sport-4 {
+    width: 9.782%;
+    height: 26px;
+    margin-left: 1.038%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.vid-5 {
+    width: 66.884%;
+    height: 16px;
+    margin-left: 18.766%;
+    margin-top: 5px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.ssylka-sport-5 {
+    width: 11.755%;
+    height: 26px;
+    margin-left: 1.038%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.drugie-sekcii-1 {
+    width: 40.139%;
+    height: 108px;
+    margin-left: 15%;
+    margin-top: -21px;
+    background-color: #f1f3ff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.ryad-podvala-3 {
+    height: 68px;
+    margin-top: 65px;
+}
+
+.niz-kontakty-2 {
+    width: 23.222%;
+    height: 24px;
+    margin-left: 0.667%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #f9f9ff;
+}
+
+.ryad-menu-1 {
+    height: 24px;
+    margin-top: -40px;
+}
+
+.niz-sekcii-3 {
+    width: 2.515%;
+    height: 20px;
+    margin-left: 38.889%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-grafik-2 {
+    width: 3.923%;
+    height: 20px;
+    margin-left: 8.805%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-tel-2 {
+    width: 23.222%;
+    height: 20px;
+    margin-left: 8.646%;
+    margin-top: 4px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-zapis-2 {
+    width: 5.558%;
+    height: 20px;
+    margin-left: 38.889%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-doki {
+    width: 3.802%;
+    height: 20px;
+    margin-left: 5.762%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-adres-3 {
+    width: 23.222%;
+    height: 40px;
+    margin-left: 15%;
+    margin-top: 8px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.podval-5 {
+    height: 253px;
+    margin-top: 64px;
+    background-color: #161c28;
+    box-shadow: inset 0 1px rgba(113,119,134,0.2);
+}
+
+.ryad-menu-2 {
+    height: 32px;
+    margin-top: 16px;
+}
+
+.nazad-znak-1 {
+    width: 4.762%;
+    height: 20px;
+    margin-left: 3.81%;
+    margin-top: 6px;
+    background-image: url(images/icon9.svg);
+    background-size: 100% 100%;
+}
+
+.k-sekcii-3 {
+    width: 12.56%;
+    height: 20px;
+    margin-left: 0.952%;
+    margin-top: 6px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.zapisatsya-9 {
+    width: 69.999%;
+    height: 16px;
+    margin-left: 17.143%;
+    margin-top: 8px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #ffffff;
+}
+
+.knopka-11 {
+    width: 22.221%;
+    height: 32px;
+    margin-left: 51.886%;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.shapka-2 {
+    height: 64px;
+    background-color: #161c28;
+}
+
+.ramka-2 {
+    width: 92.381%;
+    height: 242.5px;
+    margin-left: 3.81%;
+    margin-top: 24px;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.zag-mob {
+    width: 96.19%;
+    height: 36px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    font-family: 'Oswald';
+    font-size: 200%;
+    font-weight: 700;
+    line-height: 36px;
+    color: #161c28;
+}
+
+.pro-sport-3 {
+    width: 96.19%;
+    height: 48px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.podzag {
+    width: 95.343%;
+    height: 28px;
+    margin-left: 4.381%;
+    margin-top: 17px;
+    font-family: 'Oswald';
+    font-size: 125%;
+    font-weight: 700;
+    line-height: 28px;
+    color: #161c28;
+}
+
+.trenery-2 {
+    width: 92.381%;
+    height: 118px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.mestnoe-6 {
+    width: 95.343%;
+    height: 40px;
+    margin-left: 4.381%;
+    margin-top: 8px;
+    font-size: 87.5%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #904d00;
+}
+
+.zanyatie-3 {
+    width: 95.343%;
+    height: 20px;
+    margin-left: 4.381%;
+    margin-top: 8px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.k-grafiku-2 {
+    width: 95.343%;
+    height: 16px;
+    margin-left: 4.381%;
+    margin-top: 8px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #a1000c;
+}
+
+.blok-grafika-4 {
+    width: 92.381%;
+    height: 162px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.vozrast-2 {
+    width: 95.343%;
+    height: 40px;
+    margin-left: 4.381%;
+    margin-top: 8px;
+    font-size: 87.5%;
+    line-height: 40px;
+    color: #414754;
+}
+
+.blok-priema-2 {
+    width: 92.381%;
+    height: 110px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.niz-adres-4 {
+    width: 96.19%;
+    height: 20px;
+    margin-left: 3.81%;
+    margin-top: 24px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.niz-info-2 {
+    width: 96.19%;
+    height: 20px;
+    margin-left: 3.81%;
+    margin-top: 4px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.podval-6 {
+    height: 92px;
+    margin-top: 24px;
+    background-color: #161c28;
+}
+
+.pro-sport-4 {
+    width: 32.233%;
+    height: 84px;
+    margin-left: 15%;
+    margin-top: 24px;
+    font-size: 112.5%;
+    line-height: 28px;
+    color: #f9f9ff;
+}
+
+.den-4 {
+    width: 8.854%;
+    height: 24px;
+    margin-left: 2.412%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.chasy-9 {
+    width: 13.704%;
+    height: 20px;
+    margin-left: 73.207%;
+    margin-top: 2px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.den-5 {
+    width: 8.452%;
+    height: 24px;
+    margin-left: 2.277%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.chasy-10 {
+    width: 13.743%;
+    height: 20px;
+    margin-left: 73.843%;
+    margin-top: 2px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.den-6 {
+    width: 8.583%;
+    height: 24px;
+    margin-left: 2.277%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.chasy-11 {
+    width: 13.743%;
+    height: 20px;
+    margin-left: 73.712%;
+    margin-top: 2px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.vid-6 {
+    width: 49.503%;
+    height: 16px;
+    margin-left: 28.615%;
+    margin-top: 5px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.ssylka-sport-6 {
+    width: 7.709%;
+    height: 26px;
+    margin-left: 3.244%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.trener-10 {
+    width: 95.343%;
+    height: 40px;
+    margin-left: 4.381%;
+    margin-top: 8px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.vid-7 {
+    width: 75.595%;
+    height: 16px;
+    margin-left: 13.83%;
+    margin-top: 5px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.ssylka-sport-7 {
+    width: 15.95%;
+    height: 26px;
+    margin-left: 1.038%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.pro-sport-5 {
+    width: 96.19%;
+    height: 72px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.ryad-podvala-4 {
+    height: 20px;
+    margin-top: 33px;
+}
+
+.podval-8 {
+    height: 85px;
+    margin-top: 64px;
+    background-color: #161c28;
+    box-shadow: inset 0 1px rgba(113,119,134,0.2);
+}
+
+.niz-imya-3 {
+    width: 25.938%;
+    height: 20px;
+    margin-left: 15%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.ryad-menu-3 {
+    height: 24px;
+    margin-top: 16px;
+}
+
+.nazad-znak-2 {
+    width: 4.762%;
+    height: 20px;
+    margin-left: 3.81%;
+    margin-top: 2px;
+    background-image: url(images/icon9.svg);
+    background-size: 100% 100%;
+}
+
+.shapka-3 {
+    height: 56px;
+    background-color: #161c28;
+}
+
+/* Главная */
+
+.glavnaya .osnovanie {
+    width: 35.704%;
+    height: 20px;
+    margin-left: 15%;
+    margin-top: 64px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: rgba(249,249,255,0.8);
+}
+
+.glavnaya .zag-glav {
+    width: 27.54%;
+    height: 204px;
+    margin-left: 15%;
+    margin-top: 24px;
+    font-family: 'Oswald';
+    font-size: 400%;
+    font-weight: 700;
+    line-height: 68px;
+    color: #f9f9ff;
+}
+
+.glavnaya .foto-zala {
+    width: 99.695%;
+    height: 408px;
+    margin-left: 0.152%;
+    margin-top: 1px;
+    background-image: url(images/photo1.png);
+    background-repeat: no-repeat;
+    background-size: 100% 89.706%;
+    background-position: 0 1.19%;
+}
+
+.glavnaya .imya-zala {
+    width: 47.119%;
+    height: 24px;
+    margin-left: 3.67%;
+    margin-top: 16px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #f9f9ff;
+}
+
+.glavnaya .usloviya {
+    width: 17.457%;
+    height: 20px;
+    margin-left: 79.625%;
+    margin-top: -12px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.glavnaya .sport-zala {
+    width: 27.692%;
+    height: 20px;
+    margin-left: 3.67%;
+    margin-top: -8px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: rgba(249,249,255,0.8);
+}
+
+.glavnaya .pro-zal {
+    width: 99.695%;
+    height: 76px;
+    margin-left: 0.152%;
+    margin-top: -76px;
+    background-color: rgba(22,28,40,0.85);
+}
+
+.glavnaya .zal {
+    width: 34.167%;
+    height: 410px;
+    margin-left: 50.833%;
+    margin-top: -178.5px;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px rgba(113,119,134,0.3);
+}
+
+.glavnaya .opisanie {
+    width: 31.459%;
+    height: 84px;
+    margin-left: 15%;
+    margin-top: -207.5px;
+    font-size: 112.5%;
+    line-height: 28px;
+    color: rgba(249,249,255,0.85);
+}
+
+.glavnaya .ryad-knopok-1 {
+    height: 54px;
+    margin-top: 32px;
+}
+
+.glavnaya .vybrat-1 {
+    width: 57.373%;
+    height: 20px;
+    margin-left: 15.686%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.glavnaya .strela-1 {
+    width: 9.804%;
+    height: 20px;
+    margin-left: 1.451%;
+}
+
+.glavnaya .vybor {
+    width: 10.625%;
+    height: 52px;
+    margin-left: 15%;
+    margin-top: 1px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.glavnaya .ryad-chasov {
+    height: 20px;
+    margin-top: 17px;
+}
+
+.glavnaya .chasiki {
+    width: 7.823%;
+    height: 20px;
+    margin-left: 12.908%;
+}
+
+.glavnaya .smotret-1 {
+    width: 66.078%;
+    height: 20px;
+    margin-left: 3.129%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.glavnaya .po-vremeni {
+    width: 13.316%;
+    height: 54px;
+    margin-left: 0.833%;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px rgba(249,249,255,0.4);
+}
+
+.glavnaya .ryad-chisel {
+    height: 34px;
+    margin-top: 25px;
+}
+
+.glavnaya .chislo-sekciy {
+    width: 32.285%;
+    height: 34px;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #f9f9ff;
+}
+
+.glavnaya .chislo-zalov {
+    width: 32.285%;
+    height: 34px;
+    margin-left: 2.268%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #f9f9ff;
+}
+
+.glavnaya .s-goda {
+    width: 30.894%;
+    height: 34px;
+    margin-left: 2.268%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #f9f9ff;
+}
+
+.glavnaya .vid-sporta {
+    width: 32.285%;
+    height: 20px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.glavnaya .zaly {
+    width: 32.285%;
+    height: 20px;
+    margin-left: 2.268%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.glavnaya .istoriya {
+    width: 30.894%;
+    height: 20px;
+    margin-left: 2.268%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.glavnaya .fakty {
+    width: 34.167%;
+    height: 83px;
+    margin-left: 15%;
+    margin-top: 24px;
+    box-shadow: inset 0 1px rgba(249,249,255,0.2);
+}
+
+.glavnaya .nachalo {
+    height: 677px;
+    background-color: #161c28;
+}
+
+.glavnaya .zag-sekcii {
+    width: 35.104%;
+    height: 46px;
+    font-family: 'Oswald';
+    font-size: 250%;
+    font-weight: 600;
+    line-height: 46px;
+    color: #161c28;
+}
+
+.glavnaya .podskazka {
+    width: 41.533%;
+    height: 48px;
+    margin-top: 8px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.glavnaya .k-forme-1 {
+    width: 17.525%;
+    height: 20px;
+    margin-left: 82.475%;
+    margin-top: -20px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.glavnaya .shapka-sekciy {
+    width: 70%;
+    height: 127px;
+    margin-left: 15%;
+    margin-top: 64px;
+    box-shadow: inset 0 -1px #dde2f3;
+}
+
+.glavnaya .ryad-kart-1 {
+    height: 525.75px;
+    margin-top: 32px;
+}
+
+.glavnaya .foto-boks-1 {
+    height: 274px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo2.png);
+    background-repeat: no-repeat;
+    background-size: 112.963% 100%;
+    background-position: -1.786% 0;
+}
+
+.glavnaya .ryad-kart-2 {
+    height: 34px;
+    margin-top: 19.75px;
+}
+
+.glavnaya .niz-karty-1 {
+    width: 99.537%;
+    height: 69px;
+    margin-left: 0.231%;
+    margin-top: 44px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.glavnaya .kartochka-1 {
+    width: 22.5%;
+    height: 525.75px;
+    margin-left: 15%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .foto-borba-1 {
+    width: 99.537%;
+    height: 268.75px;
+    margin-left: 0.231%;
+    margin-top: 1px;
+    background-image: url(images/photo3.png);
+    background-repeat: no-repeat;
+    background-size: 106.744% 96%;
+    background-position: 72.414% -9.302%;
+    background-color: #e8eeff;
+}
+
+.glavnaya .trener-1 {
+    width: 92.405%;
+    height: 40px;
+    margin-left: 5.787%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #414754;
+}
+
+.glavnaya .kartochka-2 {
+    width: 22.5%;
+    height: 525.75px;
+    margin-left: 1.25%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .foto-sambo-1 {
+    width: 99.537%;
+    height: 268.75px;
+    margin-left: 0.231%;
+    margin-top: 1px;
+    background-image: url(images/photo4.png);
+    background-repeat: no-repeat;
+    background-size: 103.953% 166.326%;
+    background-position: 52.941% 25.806%;
+    background-color: #e8eeff;
+}
+
+.glavnaya .ryad-kart-3 {
+    height: 505.75px;
+    margin-top: 24px;
+}
+
+.glavnaya .foto-voleybol-1 {
+    width: 99.537%;
+    height: 268.75px;
+    margin-left: 0.231%;
+    margin-top: 1px;
+    background-image: url(images/photo5.png);
+    background-repeat: no-repeat;
+    background-size: 107.442% 114.605%;
+    background-position: 100% -0.637%;
+    background-color: #e8eeff;
+}
+
+.glavnaya .kartochka-3 {
+    width: 22.5%;
+    height: 505.75px;
+    margin-left: 15%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .foto-futbol-1 {
+    width: 99.537%;
+    height: 268.75px;
+    margin-left: 0.231%;
+    margin-top: 1px;
+    background-image: url(images/photo6.png);
+    background-repeat: no-repeat;
+    background-size: 100% 117.209%;
+    background-position: 0 34.054%;
+    background-color: #e8eeff;
+}
+
+.glavnaya .metka-zala-3 {
+    width: 88.305%;
+    height: 16px;
+    margin-left: 7.797%;
+    margin-top: 4px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.glavnaya .znachok-zala-5 {
+    width: 23.752%;
+    height: 24px;
+    margin-left: 43.924%;
+    margin-top: 5px;
+    background-color: #e8eeff;
+    border-radius: 4px;
+}
+
+.glavnaya .kartochka-4 {
+    width: 22.5%;
+    height: 505.75px;
+    margin-left: 1.25%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .foto-basketbol-1 {
+    width: 99.537%;
+    height: 268.75px;
+    margin-left: 0.231%;
+    margin-top: 1px;
+    background-image: url(images/photo7.png);
+    background-repeat: no-repeat;
+    background-size: 106.512% 122.047%;
+    background-position: 64.286% 36.709%;
+    background-color: #e8eeff;
+}
+
+.glavnaya .zag-chasy {
+    width: 17.863%;
+    height: 46px;
+    margin-left: 15%;
+    margin-top: 65px;
+    font-family: 'Oswald';
+    font-size: 250%;
+    font-weight: 600;
+    line-height: 46px;
+    color: #161c28;
+}
+
+.glavnaya .k-zapisi-1 {
+    width: 74.359%;
+    height: 20px;
+    margin-left: 14.421%;
+    margin-top: 12px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.glavnaya .knopka-2 {
+    width: 8.668%;
+    height: 44px;
+    margin-left: 76.332%;
+    margin-top: -16px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.glavnaya .mestnoe-1 {
+    width: 17.362%;
+    height: 24px;
+    margin-left: 15%;
+    margin-top: -24px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #904d00;
+}
+
+.glavnaya .stolb-sport-1 {
+    width: 3.883%;
+    height: 20px;
+    margin-left: 1.789%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .stolb-dni-1 {
+    width: 6.612%;
+    height: 20px;
+    margin-left: 8.93%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .stolb-chas-1 {
+    width: 3.502%;
+    height: 20px;
+    margin-left: 3.955%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .stolb-trener-1 {
+    width: 4.634%;
+    height: 20px;
+    margin-left: 8.957%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .stolb-mesto-1 {
+    width: 9.831%;
+    height: 20px;
+    margin-left: 29.198%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .zag-tablicy-1 {
+    width: 99.851%;
+    height: 53px;
+    margin-left: 0.074%;
+    margin-top: 1px;
+    background-color: #e8eeff;
+    box-shadow: inset 0 -1px #dde2f3;
+}
+
+.glavnaya .stroka-dnya-1 {
+    height: 24px;
+    margin-top: 15.5px;
+}
+
+.glavnaya .dni-1 {
+    width: 5.293%;
+    height: 24px;
+    margin-left: 10.095%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .chasy-1 {
+    width: 7.185%;
+    height: 20px;
+    margin-left: 5.258%;
+    margin-top: 1.5px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .trener-2 {
+    width: 5.58%;
+    height: 24px;
+    margin-left: 5.255%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .mesto-1 {
+    width: 21.529%;
+    height: 24px;
+    margin-left: 28.202%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .stroka-dnya-2 {
+    height: 24px;
+    margin-top: 17.5px;
+}
+
+.glavnaya .sport-2 {
+    width: 8.795%;
+    height: 24px;
+    margin-left: 1.789%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .dni-2 {
+    width: 4.972%;
+    height: 24px;
+    margin-left: 4.018%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .chasy-2 {
+    width: 7.196%;
+    height: 20px;
+    margin-left: 5.595%;
+    margin-top: 1.5px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .trener-3 {
+    width: 20.09%;
+    height: 24px;
+    margin-left: 5.263%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .mesto-2 {
+    width: 21.561%;
+    height: 24px;
+    margin-left: 13.742%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .stroka-1 {
+    width: 99.851%;
+    height: 58px;
+    margin-left: 0.074%;
+    margin-top: 15.5px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.glavnaya .sport-3 {
+    width: 5.407%;
+    height: 24px;
+    margin-left: 1.789%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .dni-3 {
+    width: 5.301%;
+    height: 24px;
+    margin-left: 7.406%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .chasy-3 {
+    width: 7.196%;
+    height: 20px;
+    margin-left: 5.266%;
+    margin-top: 1.5px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .trener-4 {
+    width: 4.62%;
+    height: 24px;
+    margin-left: 5.263%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .mesto-3 {
+    width: 25.924%;
+    height: 24px;
+    margin-left: 29.212%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .stroka-2 {
+    width: 99.851%;
+    height: 58px;
+    margin-left: 0.074%;
+    margin-top: -1px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.glavnaya .sport-4 {
+    width: 3.631%;
+    height: 24px;
+    margin-left: 1.789%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .dni-4 {
+    width: 5.301%;
+    height: 24px;
+    margin-left: 9.182%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .trener-5 {
+    width: 5.142%;
+    height: 24px;
+    margin-left: 5.263%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .mesto-4 {
+    width: 21.561%;
+    height: 24px;
+    margin-left: 28.691%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .sport-5 {
+    width: 4.232%;
+    height: 24px;
+    margin-left: 1.789%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .dni-5 {
+    width: 4.972%;
+    height: 24px;
+    margin-left: 8.58%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .trener-6 {
+    width: 5.738%;
+    height: 24px;
+    margin-left: 5.263%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .mesto-5 {
+    width: 9.5%;
+    height: 24px;
+    margin-left: 28.095%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .stroka-dnya-3 {
+    height: 24px;
+    margin-top: 17px;
+}
+
+.glavnaya .sport-6 {
+    width: 5.651%;
+    height: 24px;
+    margin-left: 1.789%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .dni-6 {
+    width: 4.972%;
+    height: 24px;
+    margin-left: 7.162%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .chasy-4 {
+    width: 7.196%;
+    height: 20px;
+    margin-left: 5.595%;
+    margin-top: 2px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .trener-7 {
+    width: 4.918%;
+    height: 24px;
+    margin-left: 5.263%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .mesto-6 {
+    width: 25.924%;
+    height: 24px;
+    margin-left: 28.914%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .stroka-3 {
+    width: 99.851%;
+    height: 57.5px;
+    margin-left: 0.074%;
+    margin-top: -1px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.glavnaya .tablica-1 {
+    width: 70%;
+    height: 395.5px;
+    margin-left: 15%;
+    margin-top: 24px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .blok-grafika-1 {
+    height: 623.5px;
+    margin-top: 64px;
+    background-color: #f1f3ff;
+    box-shadow: inset 0 -1px #dde2f3;
+}
+
+.glavnaya .ryad-zapisi-formy {
+    height: 472px;
+    margin-top: 64px;
+}
+
+.glavnaya .zag-zapis {
+    width: 91.759%;
+    height: 46px;
+    margin-left: 6.096%;
+    margin-top: 33px;
+    font-family: 'Oswald';
+    font-size: 250%;
+    font-weight: 600;
+    line-height: 46px;
+    color: #161c28;
+}
+
+.glavnaya .priem-1 {
+    width: 91.759%;
+    height: 48px;
+    margin-left: 6.096%;
+    margin-top: 36px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.glavnaya .zayavka-1 {
+    width: 85.08%;
+    height: 60px;
+    margin-left: 3.366%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #4d2600;
+}
+
+.glavnaya .pamyatka-1 {
+    width: 87.808%;
+    height: 92px;
+    margin-left: 6.096%;
+    margin-top: 36px;
+    background-color: #ffede3;
+    border-radius: 4px;
+}
+
+.glavnaya .spravki {
+    width: 91.759%;
+    height: 20px;
+    margin-left: 6.096%;
+    margin-top: 24px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .direktor {
+    width: 91.759%;
+    height: 20px;
+    margin-left: 6.096%;
+    margin-top: 8px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.glavnaya .k-forme-2 {
+    width: 51.316%;
+    height: 20px;
+    margin-left: 22.711%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.glavnaya .strela-2 {
+    width: 3.787%;
+    height: 18px;
+    margin-left: -0.525%;
+    margin-top: 1px;
+}
+
+.glavnaya .knopka-3 {
+    width: 87.808%;
+    height: 52px;
+    margin-left: 6.096%;
+    margin-top: 24px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.glavnaya .blok-zapisi-1 {
+    width: 28.194%;
+    height: 472px;
+    margin-left: 15%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .zag-nagrady {
+    width: 31.414%;
+    height: 34px;
+    margin-left: 4.282%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.glavnaya .nagrady {
+    width: 22.769%;
+    height: 20px;
+    margin-left: 38.232%;
+    margin-top: 7px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.glavnaya .o-nagradah {
+    width: 95.551%;
+    height: 72px;
+    margin-left: 4.282%;
+    margin-top: 16px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.glavnaya .dostizheniya {
+    width: 40.139%;
+    height: 188px;
+    margin-left: 1.667%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .zag-novosti {
+    width: 35.518%;
+    height: 34px;
+    margin-left: 4.282%;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.glavnaya .vse-novosti {
+    width: 13.632%;
+    height: 20px;
+    margin-left: 42.872%;
+    margin-top: 7px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.glavnaya .novost-1 {
+    width: 52.559%;
+    height: 24px;
+    margin-left: 4.282%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .data {
+    width: 12.204%;
+    height: 20px;
+    margin-left: 24.727%;
+    margin-top: 2px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.glavnaya .novost-2 {
+    width: 70.622%;
+    height: 24px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .arhiv {
+    width: 11.577%;
+    height: 20px;
+    margin-left: 17.801%;
+    margin-top: 2px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.glavnaya .stroka-novosti {
+    width: 91.436%;
+    height: 41px;
+    margin-left: 4.282%;
+    margin-top: 8px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.glavnaya .novosti {
+    width: 40.139%;
+    height: 197px;
+    margin-left: 44.861%;
+    margin-top: -260px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .ryad-podvala-1 {
+    height: 186px;
+    margin-top: 65px;
+}
+
+.glavnaya .o-shkole-kratko-1 {
+    width: 92.254%;
+    height: 60px;
+    margin-left: 5.859%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.glavnaya .blok-info-1 {
+    width: 22.222%;
+    height: 186px;
+    margin-left: 0.667%;
+    background-color: rgba(249,249,255,0.05);
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px rgba(249,249,255,0.15);
+}
+
+.glavnaya .niz-sekcii-1 {
+    width: 2.552%;
+    height: 20px;
+    margin-left: 38.889%;
+    margin-top: -158px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.glavnaya .podval-1 {
+    height: 315px;
+    margin-top: 127px;
+    background-color: #161c28;
+    box-shadow: inset 0 1px rgba(113,119,134,0.2);
+}
+
+.glavnaya .foto-zala-mob {
+    width: 99.485%;
+    height: 240.5px;
+    margin-left: 0.258%;
+    margin-top: 1px;
+    background-image: url(images/photo1.png);
+    background-repeat: no-repeat;
+    background-size: 118.653% 106.445%;
+    background-position: 50% 51.613%;
+}
+
+.glavnaya .ramka-zala {
+    width: 92.381%;
+    height: 242.5px;
+    margin-left: 3.81%;
+    margin-top: 24px;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px rgba(113,119,134,0.3);
+}
+
+.glavnaya .mesto-shkoly {
+    width: 96.19%;
+    height: 20px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.glavnaya .zag-glav-mob {
+    width: 96.19%;
+    height: 72px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    font-family: 'Oswald';
+    font-size: 200%;
+    font-weight: 700;
+    line-height: 36px;
+    color: #f9f9ff;
+}
+
+.glavnaya .sovet-1 {
+    width: 96.19%;
+    height: 48px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #f9f9ff;
+}
+
+.glavnaya .vybrat-2 {
+    width: 28.866%;
+    height: 20px;
+    margin-left: 35.567%;
+    margin-top: 14px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.glavnaya .smotret-2 {
+    width: 41.665%;
+    height: 20px;
+    margin-left: 29.168%;
+    margin-top: 15px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+    text-align: center;
+}
+
+.glavnaya .knopka-chasy-1 {
+    width: 92.381%;
+    height: 50px;
+    margin-left: 3.81%;
+    margin-top: 8px;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px rgba(249,249,255,0.4);
+}
+
+.glavnaya .start-mob {
+    height: 608.5px;
+    background-color: #161c28;
+}
+
+.glavnaya .zag-sekcii-mob {
+    width: 96.19%;
+    height: 34px;
+    margin-left: 3.81%;
+    margin-top: 32px;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.glavnaya .foto-boks-2 {
+    height: 177.5px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo1.png);
+    background-repeat: no-repeat;
+    background-size: 107.326% 131.268%;
+    background-position: 50% 47.748%;
+}
+
+.glavnaya .ryad-sporta-1 {
+    height: 34px;
+    margin-top: -0.5px;
+}
+
+.glavnaya .zapisatsya-2 {
+    width: 36.537%;
+    height: 20px;
+    margin-left: 31.732%;
+    margin-top: 10px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.glavnaya .foto-borba-2 {
+    height: 177.5px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo8.png);
+    background-repeat: no-repeat;
+    background-size: 106.758% 131.268%;
+    background-position: 30.932% 24.324%;
+}
+
+.glavnaya .zapisatsya-3 {
+    width: 41.41%;
+    height: 20px;
+    margin-left: 29.295%;
+    margin-top: 10px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.glavnaya .ryad-mini-1 {
+    height: 82px;
+    margin-top: 16px;
+}
+
+.glavnaya .sport-7 {
+    width: 85.8%;
+    height: 24px;
+    margin-left: 8.947%;
+    margin-top: 17px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .metka-zala-4 {
+    width: 85.8%;
+    height: 20px;
+    margin-left: 8.947%;
+    margin-top: 4px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.glavnaya .mini-1 {
+    width: 45.238%;
+    height: 82px;
+    margin-left: 3.81%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .mini-2 {
+    width: 45.238%;
+    height: 82px;
+    margin-left: 1.905%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .ryad-mini-2 {
+    height: 82px;
+    margin-top: 8px;
+}
+
+.glavnaya .zag-chasy-mob {
+    width: 96.19%;
+    height: 34px;
+    margin-left: 3.81%;
+    margin-top: 33px;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.glavnaya .zanyatie-1 {
+    width: 30.076%;
+    height: 24px;
+    margin-left: 4.381%;
+    margin-top: 17px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .chasy-5 {
+    width: 24.889%;
+    height: 20px;
+    margin-left: 71.802%;
+    margin-top: -12px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.glavnaya .trener-8 {
+    width: 17.01%;
+    height: 20px;
+    margin-left: 4.381%;
+    margin-top: -8px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.glavnaya .urok-1 {
+    width: 92.381%;
+    height: 78px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .zanyatie-2 {
+    width: 50.933%;
+    height: 24px;
+    margin-left: 4.381%;
+    margin-top: 17px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.glavnaya .trener-9 {
+    width: 28.996%;
+    height: 20px;
+    margin-left: 4.381%;
+    margin-top: -8px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.glavnaya .urok-2 {
+    width: 92.381%;
+    height: 78px;
+    margin-left: 3.81%;
+    margin-top: 8px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .blok-grafika-2 {
+    height: 316px;
+    margin-top: 32px;
+    background-color: #f1f3ff;
+    box-shadow: inset 0 -1px #dde2f3;
+}
+
+.glavnaya .zag-zapis-mob {
+    width: 91.034%;
+    height: 34px;
+    margin-left: 6.443%;
+    margin-top: 25px;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.glavnaya .zayavka-2 {
+    width: 91.034%;
+    height: 40px;
+    margin-left: 6.443%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.glavnaya .k-forme-3 {
+    width: 34.757%;
+    height: 20px;
+    margin-left: 32.621%;
+    margin-top: 14px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.glavnaya .knopka-6 {
+    width: 87.113%;
+    height: 48px;
+    margin-left: 6.443%;
+    margin-top: 16px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.glavnaya .blok-zapisi-2 {
+    width: 92.381%;
+    height: 204px;
+    margin-left: 3.81%;
+    margin-top: 32px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.glavnaya .podval-2 {
+    height: 164px;
+    margin-top: 32px;
+    background-color: #161c28;
+}
+
+/* Секции */
+
+.sekcii .otdel {
+    width: 21.031%;
+    height: 20px;
+    margin-left: 15%;
+    margin-top: 32px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.sekcii .zag-katalog {
+    width: 33.742%;
+    height: 68px;
+    margin-left: 15%;
+    margin-top: 8px;
+    font-family: 'Oswald';
+    font-size: 400%;
+    font-weight: 700;
+    line-height: 68px;
+    color: #f9f9ff;
+}
+
+.sekcii .pro-sekcii {
+    width: 33.449%;
+    height: 56px;
+    margin-left: 15%;
+    margin-top: 8px;
+    font-size: 112.5%;
+    line-height: 28px;
+    color: #f9f9ff;
+}
+
+.sekcii .ryad-filtrov-1 {
+    height: 42px;
+    margin-top: -42px;
+}
+
+.sekcii .vse-1 {
+    width: 60.064%;
+    height: 20px;
+    margin-left: 20.447%;
+    margin-top: 10px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.sekcii .filtr-vse-1 {
+    width: 4.076%;
+    height: 40px;
+    margin-left: 64.084%;
+    margin-top: 1px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.sekcii .edinoborstva {
+    width: 77.614%;
+    height: 20px;
+    margin-left: 11.193%;
+    margin-top: 11px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+    text-align: center;
+}
+
+.sekcii .filtr-borba {
+    width: 7.91%;
+    height: 42px;
+    margin-left: 0.417%;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px rgba(249,249,255,0.3);
+}
+
+.sekcii .igry {
+    width: 78.128%;
+    height: 20px;
+    margin-left: 10.936%;
+    margin-top: 11px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+    text-align: center;
+}
+
+.sekcii .filtr-igry {
+    width: 8.096%;
+    height: 42px;
+    margin-left: 0.417%;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px rgba(249,249,255,0.3);
+}
+
+.sekcii .katalog {
+    height: 225px;
+    background-color: #161c28;
+    box-shadow: inset 0 -1px rgba(113,119,134,0.2);
+}
+
+.sekcii .mestnoe-3 {
+    width: 73.15%;
+    height: 24px;
+    margin-left: 15%;
+    margin-top: 64px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #904d00;
+}
+
+.sekcii .ryad-kart-4 {
+    height: 585.75px;
+    margin-top: 24px;
+}
+
+.sekcii .foto-boks-3 {
+    height: 268.75px;
+    background-image: url(images/photo1.png);
+    background-repeat: no-repeat;
+    background-size: 116.279% 104.186%;
+    background-position: 50% 97.778%;
+}
+
+.sekcii .fon-foto-1 {
+    width: 99.537%;
+    height: 268.75px;
+    margin-left: 0.231%;
+    margin-top: 1px;
+    background-color: #e8eeff;
+}
+
+.sekcii .pro-sport-1 {
+    width: 92.405%;
+    height: 40px;
+    margin-left: 5.787%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.sekcii .k-sekcii-1 {
+    width: 32.349%;
+    height: 20px;
+    margin-left: 5.581%;
+    margin-top: -28px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.sekcii .kartochka-6 {
+    width: 22.5%;
+    height: 585.75px;
+    margin-left: 15%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.sekcii .foto-borba-3 {
+    height: 268.75px;
+    background-image: url(images/photo8.png);
+    background-repeat: no-repeat;
+    background-size: 115.349% 103.814%;
+    background-position: -0% 97.561%;
+}
+
+.sekcii .kartochka-7 {
+    width: 22.5%;
+    height: 585.75px;
+    margin-left: 1.25%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.sekcii .foto-sambo-2 {
+    height: 270px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo4.png);
+    background-repeat: no-repeat;
+    background-size: 103.472% 165.556%;
+    background-position: 13.333% 38.418%;
+}
+
+.sekcii .fon-foto-2 {
+    width: 99.537%;
+    height: 268.75px;
+    margin-left: 0.231%;
+    margin-top: -269px;
+    background-color: #e8eeff;
+}
+
+.sekcii .foto-voleybol-2 {
+    height: 270.25px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo5.png);
+    background-repeat: no-repeat;
+    background-size: 106.944% 113.969%;
+    background-position: 50% 100%;
+}
+
+.sekcii .fon-foto-3 {
+    width: 99.537%;
+    height: 268.75px;
+    margin-left: 0.231%;
+    margin-top: -269.25px;
+    background-color: #e8eeff;
+}
+
+.sekcii .foto-futbol-2 {
+    height: 270.25px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo6.png);
+    background-repeat: no-repeat;
+    background-size: 99.537% 116.559%;
+    background-position: 0% 100%;
+}
+
+.sekcii .metka-zala-5 {
+    width: 87.046%;
+    height: 16px;
+    margin-left: 6.87%;
+    margin-top: 4px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.sekcii .znachok-zala-9 {
+    width: 26.956%;
+    height: 24px;
+    margin-left: 40.72%;
+    margin-top: 5px;
+    background-color: #e8eeff;
+    border-radius: 4px;
+}
+
+.sekcii .foto-basketbol-2 {
+    height: 271.25px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo7.png);
+    background-repeat: no-repeat;
+    background-size: 106.019% 120.922%;
+    background-position: 50% 100%;
+}
+
+.sekcii .fon-foto-4 {
+    width: 99.537%;
+    height: 268.75px;
+    margin-left: 0.231%;
+    margin-top: -270.25px;
+    background-color: #e8eeff;
+}
+
+.sekcii .ryad-podvala-2 {
+    height: 166px;
+    margin-top: 65px;
+}
+
+.sekcii .o-shkole-kratko-2 {
+    width: 92.254%;
+    height: 40px;
+    margin-left: 5.859%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.sekcii .blok-info-2 {
+    width: 22.222%;
+    height: 166px;
+    margin-left: 0.667%;
+    background-color: rgba(249,249,255,0.05);
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px rgba(249,249,255,0.15);
+}
+
+.sekcii .niz-sekcii-2 {
+    width: 2.552%;
+    height: 20px;
+    margin-left: 38.889%;
+    margin-top: -138px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.sekcii .podval-3 {
+    height: 295px;
+    margin-top: 64px;
+    background-color: #161c28;
+    box-shadow: inset 0 1px rgba(113,119,134,0.2);
+}
+
+.sekcii .mestnoe-4 {
+    width: 96.19%;
+    height: 20px;
+    margin-left: 3.81%;
+    margin-top: 4px;
+    font-size: 87.5%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #904d00;
+}
+
+.sekcii .foto-boks-4 {
+    height: 177px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo1.png);
+    background-repeat: no-repeat;
+    background-size: 113.775% 139.548%;
+    background-position: 50.936% 51.429%;
+}
+
+.sekcii .ryad-sporta-2 {
+    height: 34px;
+}
+
+.sekcii .ryad-knopok-2 {
+    height: 42px;
+    margin-top: 8px;
+}
+
+.sekcii .podrobnee {
+    width: 43.578%;
+    height: 20px;
+    margin-left: 28.211%;
+    margin-top: 11px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+    text-align: center;
+}
+
+.sekcii .knopka-info {
+    width: 44.588%;
+    height: 42px;
+    margin-left: 4.381%;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #717786;
+}
+
+.sekcii .zapisatsya-4 {
+    width: 43.301%;
+    height: 20px;
+    margin-left: 28.35%;
+    margin-top: 9.5px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.sekcii .knopka-7 {
+    width: 44.588%;
+    height: 42px;
+    margin-left: 2.062%;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.sekcii .kartochka-8 {
+    width: 92.381%;
+    height: 306px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.sekcii .foto-borba-4 {
+    height: 177px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo8.png);
+    background-repeat: no-repeat;
+    background-size: 105.928% 130.614%;
+    background-position: 47.826% 22.318%;
+}
+
+.sekcii .zapisatsya-5 {
+    width: 21.161%;
+    height: 20px;
+    margin-left: 39.419%;
+    margin-top: 10px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.sekcii .foto-sambo-3 {
+    height: 161px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo4.png);
+    background-repeat: no-repeat;
+    background-size: 107.99% 260.248%;
+    background-position: 51.613% 27.519%;
+}
+
+.sekcii .zag-vida {
+    width: 95.343%;
+    height: 34px;
+    margin-left: 4.381%;
+    margin-top: 16px;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.sekcii .foto-voleybol-3 {
+    height: 161px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo5.png);
+    background-repeat: no-repeat;
+    background-size: 107.99% 173.499%;
+    background-position: 32.258% 13.662%;
+}
+
+.sekcii .foto-futbol-3 {
+    height: 161px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo6.png);
+    background-repeat: no-repeat;
+    background-size: 102.577% 181.378%;
+    background-position: 50% 11.456%;
+}
+
+.sekcii .foto-basketbol-3 {
+    height: 161px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    background-image: url(images/photo7.png);
+    background-repeat: no-repeat;
+    background-size: 100% 172.712%;
+    background-position: 0 26.509%;
+}
+
+.sekcii .podval-4 {
+    height: 164px;
+    margin-top: 24px;
+    background-color: #161c28;
+}
+
+/* Секция бокса */
+
+.boks .zapisatsya-6 {
+    width: 66.47%;
+    height: 20px;
+    margin-left: 11.803%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.boks .strela-4 {
+    width: 8.852%;
+    height: 18px;
+    margin-left: 1.072%;
+    margin-top: 1px;
+}
+
+.boks .knopka-8 {
+    width: 10.591%;
+    height: 44px;
+    margin-left: 47.669%;
+    margin-top: 0.5px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.boks .k-sekcii-2 {
+    width: 2.747%;
+    height: 20px;
+    margin-left: 36.592%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.boks .foto-boks-5 {
+    width: 99.695%;
+    height: 408px;
+    margin-left: 0.152%;
+    margin-top: 1px;
+    background-image: url(images/photo1.png);
+    background-repeat: no-repeat;
+    background-size: 111.468% 100%;
+    background-position: 50.667% 0;
+}
+
+.boks .pro-sport-2 {
+    width: 32.339%;
+    height: 84px;
+    margin-left: 15%;
+    margin-top: 24px;
+    font-size: 112.5%;
+    line-height: 28px;
+    color: #f9f9ff;
+}
+
+.boks .zapisatsya-7 {
+    width: 61.621%;
+    height: 20px;
+    margin-left: 14.589%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.boks .strela-5 {
+    width: 8.206%;
+    height: 18px;
+    margin-left: 0.994%;
+    margin-top: 1px;
+}
+
+.boks .knopka-9 {
+    width: 11.424%;
+    height: 52px;
+    margin-left: 15%;
+    margin-top: 1px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.boks .zapisatsya-8 {
+    width: 27.349%;
+    height: 20px;
+    margin-left: 36.233%;
+    margin-top: 16px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.boks .vid-1 {
+    width: 89.267%;
+    height: 16px;
+    margin-left: 7.288%;
+    margin-top: 5px;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 16px;
+    color: #161c28;
+}
+
+.boks .ssylka-sport-1 {
+    width: 30.266%;
+    height: 26px;
+    margin-left: 3.244%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.boks .foto-boks-6 {
+    width: 99.485%;
+    height: 240.5px;
+    margin-left: 0.258%;
+    margin-top: 1px;
+    background-image: url(images/photo1.png);
+    background-repeat: no-repeat;
+    background-size: 122.798% 110.187%;
+    background-position: 21.591% 53.061%;
+}
+
+.boks .zapisatsya-10 {
+    width: 33.335%;
+    height: 20px;
+    margin-left: 33.332%;
+    margin-top: 14px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Секция вольной борьбы */
+
+.borba .zapisatsya-11 {
+    width: 69.444%;
+    height: 20px;
+    margin-left: 10.88%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.borba .strela-6 {
+    width: 8.16%;
+    height: 18px;
+    margin-left: 0.636%;
+    margin-top: 1px;
+}
+
+.borba .knopka-12 {
+    width: 11.489%;
+    height: 44px;
+    margin-left: 46.77%;
+    margin-top: 0.5px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.borba .k-sekcii-4 {
+    width: 2.747%;
+    height: 20px;
+    margin-left: 36.143%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.borba .foto-borba-5 {
+    width: 99.695%;
+    height: 408px;
+    margin-left: 0.152%;
+    margin-top: 1px;
+    background-image: url(images/photo8.png);
+    background-repeat: no-repeat;
+    background-size: 116.82% 105.392%;
+    background-position: 20% -0%;
+}
+
+.borba .zapisatsya-12 {
+    width: 64.748%;
+    height: 20px;
+    margin-left: 13.526%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.borba .strela-7 {
+    width: 7.608%;
+    height: 18px;
+    margin-left: 0.593%;
+    margin-top: 1px;
+}
+
+.borba .knopka-13 {
+    width: 12.322%;
+    height: 52px;
+    margin-left: 15%;
+    margin-top: 1px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.borba .pro-trenera-2 {
+    width: 95.551%;
+    height: 48px;
+    margin-left: 4.282%;
+    margin-top: 16px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 48px;
+    color: #414754;
+}
+
+.borba .trenery-3 {
+    width: 40.139%;
+    height: 164px;
+    margin-left: 15%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.borba .blok-grafika-5 {
+    width: 40.139%;
+    height: 276px;
+    margin-left: 15%;
+    margin-top: -8px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.borba .zapisatsya-13 {
+    width: 43.969%;
+    height: 20px;
+    margin-left: 28.104%;
+    margin-top: 16px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.borba .blok-priema-3 {
+    width: 28.194%;
+    height: 273px;
+    margin-left: 56.806%;
+    margin-top: -244px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.borba .drugie-sekcii-2 {
+    width: 40.139%;
+    height: 108px;
+    margin-left: 15%;
+    margin-top: 3px;
+    background-color: #f1f3ff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.borba .foto-borba-6 {
+    width: 99.485%;
+    height: 240.5px;
+    margin-left: 0.258%;
+    margin-top: 1px;
+    background-image: url(images/photo8.png);
+    background-repeat: no-repeat;
+    background-size: 116.58% 105.198%;
+    background-position: 39.062% 96%;
+}
+
+.borba .trenery-4 {
+    width: 92.381%;
+    height: 138px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.borba .zapisatsya-14 {
+    width: 37.781%;
+    height: 20px;
+    margin-left: 31.11%;
+    margin-top: 14px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Секция самбо */
+
+.sambo .zapisatsya-15 {
+    width: 68.336%;
+    height: 20px;
+    margin-left: 11.224%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.sambo .strela-8 {
+    width: 8.418%;
+    height: 18px;
+    margin-left: 0.799%;
+    margin-top: 1px;
+}
+
+.sambo .knopka-14 {
+    width: 11.137%;
+    height: 44px;
+    margin-left: 47.122%;
+    margin-top: 0.5px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.sambo .k-sekcii-5 {
+    width: 2.747%;
+    height: 20px;
+    margin-left: 36.319%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.sambo .foto-sambo-4 {
+    width: 34.167%;
+    height: 410px;
+    margin-left: 50.833%;
+    margin-top: 64px;
+    background-image: url(images/photo4.png);
+    background-repeat: no-repeat;
+    background-size: 105.335% 168.537%;
+    background-position: 102.857% 30.249%;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px rgba(113,119,134,0.3);
+}
+
+.sambo .zapisatsya-16 {
+    width: 63.578%;
+    height: 20px;
+    margin-left: 13.923%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.sambo .strela-9 {
+    width: 7.832%;
+    height: 18px;
+    margin-left: 0.743%;
+    margin-top: 1px;
+}
+
+.sambo .knopka-15 {
+    width: 11.97%;
+    height: 52px;
+    margin-left: 15%;
+    margin-top: 1px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.sambo .zapisatsya-17 {
+    width: 29.453%;
+    height: 20px;
+    margin-left: 35.166%;
+    margin-top: 16px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.sambo .foto-sambo-5 {
+    width: 92.381%;
+    height: 242.5px;
+    margin-left: 3.81%;
+    margin-top: 24px;
+    background-image: url(images/photo4.png);
+    background-repeat: no-repeat;
+    background-size: 108.763% 174.021%;
+    background-position: 50% 39.554%;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.sambo .zapisatsya-18 {
+    width: 36.039%;
+    height: 20px;
+    margin-left: 31.981%;
+    margin-top: 14px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Секция волейбола */
+
+.voleybol .zapisatsya-19 {
+    width: 71.927%;
+    height: 20px;
+    margin-left: 10.111%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.voleybol .strela-10 {
+    width: 7.583%;
+    height: 18px;
+    margin-left: 0.269%;
+    margin-top: 1px;
+}
+
+.voleybol .knopka-16 {
+    width: 12.363%;
+    height: 44px;
+    margin-left: 45.897%;
+    margin-top: 0.5px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.voleybol .k-sekcii-6 {
+    width: 2.747%;
+    height: 20px;
+    margin-left: 35.707%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.voleybol .foto-voleybol-4 {
+    width: 99.695%;
+    height: 408px;
+    margin-left: 0.152%;
+    margin-top: 1px;
+    background-image: url(images/photo5.png);
+    background-repeat: no-repeat;
+    background-size: 115.138% 123.039%;
+    background-position: 50.505% 50%;
+}
+
+.voleybol .pro-sport-6 {
+    width: 33.435%;
+    height: 84px;
+    margin-left: 15%;
+    margin-top: 24px;
+    font-size: 112.5%;
+    line-height: 28px;
+    color: #f9f9ff;
+}
+
+.voleybol .zapisatsya-20 {
+    width: 67.382%;
+    height: 20px;
+    margin-left: 12.629%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.voleybol .strela-11 {
+    width: 7.104%;
+    height: 18px;
+    margin-left: 0.256%;
+    margin-top: 1px;
+}
+
+.voleybol .knopka-17 {
+    width: 13.197%;
+    height: 52px;
+    margin-left: 15%;
+    margin-top: 1px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.voleybol .zapisatsya-21 {
+    width: 34.502%;
+    height: 20px;
+    margin-left: 32.57%;
+    margin-top: 16px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.voleybol .foto-voleybol-5 {
+    width: 92.381%;
+    height: 242.5px;
+    margin-left: 3.81%;
+    margin-top: 24px;
+    background-image: url(images/photo5.png);
+    background-repeat: no-repeat;
+    background-size: 119.072% 127.01%;
+    background-position: 60.811% 32.061%;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.voleybol .zapisatsya-22 {
+    width: 42.108%;
+    height: 20px;
+    margin-left: 28.946%;
+    margin-top: 14px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Секция футбола */
+
+.futbol .zapisatsya-23 {
+    width: 69.649%;
+    height: 20px;
+    margin-left: 10.816%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.futbol .strela-12 {
+    width: 8.112%;
+    height: 18px;
+    margin-left: 0.606%;
+    margin-top: 1px;
+}
+
+.futbol .knopka-18 {
+    width: 11.557%;
+    height: 44px;
+    margin-left: 46.703%;
+    margin-top: 0.5px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.futbol .k-sekcii-7 {
+    width: 2.747%;
+    height: 20px;
+    margin-left: 36.109%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.futbol .foto-futbol-4 {
+    width: 99.695%;
+    height: 408px;
+    margin-left: 0.152%;
+    margin-top: 1px;
+    background-image: url(images/photo6.png);
+    background-repeat: no-repeat;
+    background-size: 103.211% 121.324%;
+    background-position: 52.381% 50.575%;
+}
+
+.futbol .pro-sport-7 {
+    width: 33.586%;
+    height: 84px;
+    margin-left: 15%;
+    margin-top: 24px;
+    font-size: 112.5%;
+    line-height: 28px;
+    color: #f9f9ff;
+}
+
+.futbol .zapisatsya-24 {
+    width: 64.965%;
+    height: 20px;
+    margin-left: 13.452%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.futbol .strela-13 {
+    width: 7.567%;
+    height: 18px;
+    margin-left: 0.565%;
+    margin-top: 1px;
+}
+
+.futbol .knopka-19 {
+    width: 12.39%;
+    height: 52px;
+    margin-left: 15%;
+    margin-top: 1px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.futbol .zapisatsya-25 {
+    width: 31.136%;
+    height: 20px;
+    margin-left: 34.377%;
+    margin-top: 16px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.futbol .foto-futbol-5 {
+    width: 92.381%;
+    height: 242.5px;
+    margin-left: 3.81%;
+    margin-top: 24px;
+    background-image: url(images/photo6.png);
+    background-repeat: no-repeat;
+    background-size: 104.124% 122.062%;
+    background-position: -0% 24.299%;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.futbol .zapisatsya-26 {
+    width: 38.116%;
+    height: 20px;
+    margin-left: 30.942%;
+    margin-top: 14px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Секция баскетбола */
+
+.basketbol .zapisatsya-27 {
+    width: 72.473%;
+    height: 20px;
+    margin-left: 9.94%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.basketbol .strela-14 {
+    width: 7.455%;
+    height: 18px;
+    margin-left: 0.192%;
+    margin-top: 1px;
+}
+
+.basketbol .knopka-20 {
+    width: 12.576%;
+    height: 44px;
+    margin-left: 45.684%;
+    margin-top: 0.5px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.basketbol .k-sekcii-8 {
+    width: 2.747%;
+    height: 20px;
+    margin-left: 35.6%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.basketbol .foto-basketbol-4 {
+    width: 99.695%;
+    height: 408px;
+    margin-left: 0.152%;
+    margin-top: 1px;
+    background-image: url(images/photo7.png);
+    background-repeat: no-repeat;
+    background-size: 108.257% 124.265%;
+    background-position: 100% 50.505%;
+}
+
+.basketbol .pro-sport-8 {
+    width: 32.712%;
+    height: 84px;
+    margin-left: 15%;
+    margin-top: 24px;
+    font-size: 112.5%;
+    line-height: 28px;
+    color: #f9f9ff;
+}
+
+.basketbol .zapisatsya-28 {
+    width: 67.969%;
+    height: 20px;
+    margin-left: 12.43%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+.basketbol .strela-15 {
+    width: 6.992%;
+    height: 18px;
+    margin-left: 0.181%;
+    margin-top: 1px;
+}
+
+.basketbol .knopka-21 {
+    width: 13.409%;
+    height: 52px;
+    margin-left: 15%;
+    margin-top: 1px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.basketbol .zapisatsya-29 {
+    width: 35.344%;
+    height: 20px;
+    margin-left: 32.225%;
+    margin-top: 16px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.basketbol .foto-basketbol-5 {
+    width: 92.381%;
+    height: 242.5px;
+    margin-left: 3.81%;
+    margin-top: 24px;
+    background-image: url(images/photo7.png);
+    background-repeat: no-repeat;
+    background-size: 118.041% 135.258%;
+    background-position: 22.857% 38.596%;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.basketbol .zapisatsya-30 {
+    width: 43.157%;
+    height: 20px;
+    margin-left: 28.421%;
+    margin-top: 14px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Расписание */
+
+.raspisanie .zag-grafik {
+    height: 68px;
+    font-family: 'Oswald';
+    font-size: 400%;
+    font-weight: 700;
+    line-height: 68px;
+    color: #161c28;
+}
+
+.raspisanie .mestnoe-7 {
+    height: 24px;
+    margin-top: 8px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #904d00;
+}
+
+.raspisanie .shapka-grafika {
+    width: 70%;
+    height: 125px;
+    margin-left: 15%;
+    margin-top: 64px;
+    box-shadow: inset 0 -1px #dde2f3;
+}
+
+.raspisanie .ryad-filtrov-2 {
+    height: 38px;
+    margin-top: 32px;
+}
+
+.raspisanie .vse-2 {
+    width: 21.254%;
+    height: 20px;
+    margin-left: 38.966%;
+    margin-top: 8.5px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.raspisanie .filtr-vse-2 {
+    width: 5.881%;
+    height: 38px;
+    margin-left: 15%;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.raspisanie .sport-8 {
+    width: 47.733%;
+    height: 20px;
+    margin-left: 26.134%;
+    margin-top: 9px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+    text-align: center;
+}
+
+.raspisanie .filtr-1 {
+    width: 3.388%;
+    height: 38px;
+    margin-left: 0.417%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.raspisanie .sport-9 {
+    width: 76.172%;
+    height: 20px;
+    margin-left: 11.914%;
+    margin-top: 9px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+    text-align: center;
+}
+
+.raspisanie .filtr-2 {
+    width: 7.432%;
+    height: 38px;
+    margin-left: 0.417%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.raspisanie .sport-10 {
+    width: 65.963%;
+    height: 20px;
+    margin-left: 17.019%;
+    margin-top: 9px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+    text-align: center;
+}
+
+.raspisanie .filtr-3 {
+    width: 5.203%;
+    height: 38px;
+    margin-left: 0.417%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.raspisanie .sport-11 {
+    width: 55.81%;
+    height: 20px;
+    margin-left: 22.095%;
+    margin-top: 9px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+    text-align: center;
+}
+
+.raspisanie .filtr-4 {
+    width: 4.007%;
+    height: 38px;
+    margin-left: 0.417%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.raspisanie .sport-12 {
+    width: 59.854%;
+    height: 20px;
+    margin-left: 20.073%;
+    margin-top: 9px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+    text-align: center;
+}
+
+.raspisanie .filtr-5 {
+    width: 4.411%;
+    height: 38px;
+    margin-left: 0.417%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.raspisanie .sport-13 {
+    width: 67.041%;
+    height: 20px;
+    margin-left: 16.479%;
+    margin-top: 9px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+    text-align: center;
+}
+
+.raspisanie .filtr-6 {
+    width: 5.373%;
+    height: 38px;
+    margin-left: 0.417%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.raspisanie .stolb-chas-2 {
+    width: 3.502%;
+    height: 40px;
+    margin-left: 22.029%;
+    margin-top: 16px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 40px;
+    color: #161c28;
+}
+
+.raspisanie .ryad-stolbcov {
+    height: 20px;
+    margin-top: -30.5px;
+}
+
+.raspisanie .stolb-sport-2 {
+    width: 5.93%;
+    height: 20px;
+    margin-left: 1.788%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .stolb-dni-2 {
+    width: 2.325%;
+    height: 20px;
+    margin-left: 5.895%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .stolb-trener-2 {
+    width: 4.634%;
+    height: 20px;
+    margin-left: 17.56%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .stolb-mesto-2 {
+    width: 3.366%;
+    height: 20px;
+    margin-left: 25.746%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .stolb-deystvie {
+    width: 5.036%;
+    height: 20px;
+    margin-left: 24.031%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .zag-tablicy-2 {
+    width: 99.851%;
+    height: 73.5px;
+    margin-left: 0.074%;
+    margin-top: 1px;
+    background-color: #e8eeff;
+    box-shadow: inset 0 -1px #dde2f3;
+}
+
+.raspisanie .stroka-dnya-4 {
+    height: 48px;
+    margin-top: 15.5px;
+}
+
+.raspisanie .dni-7 {
+    width: 3.717%;
+    height: 48px;
+    margin-left: 13.667%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .zapisatsya-31 {
+    width: 5.871%;
+    height: 20px;
+    margin-left: 73.83%;
+    margin-top: 3px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.raspisanie .stroka-dnya-5 {
+    height: 24px;
+    margin-top: -36px;
+}
+
+.raspisanie .chasy-12 {
+    width: 7.185%;
+    height: 20px;
+    margin-left: 17.512%;
+    margin-top: 1.5px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .trener-11 {
+    width: 5.58%;
+    height: 24px;
+    margin-left: 4.266%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .mesto-7 {
+    width: 21.529%;
+    height: 24px;
+    margin-left: 24.754%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .vpravo-1 {
+    width: 1.429%;
+    height: 20px;
+    margin-left: 91.214%;
+    margin-top: -9px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.raspisanie .stroka-dnya-6 {
+    height: 48px;
+    margin-top: 17.5px;
+}
+
+.raspisanie .sport-14 {
+    width: 4.674%;
+    height: 48px;
+    margin-left: 1.788%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .trener-12 {
+    width: 25.216%;
+    height: 48px;
+    margin-left: 27.036%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .zapisatsya-32 {
+    width: 5.88%;
+    height: 20px;
+    margin-left: 32.561%;
+    margin-top: 3px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.raspisanie .dni-8 {
+    width: 4.972%;
+    height: 24px;
+    margin-left: 13.613%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .chasy-13 {
+    width: 7.196%;
+    height: 20px;
+    margin-left: 3.443%;
+    margin-top: 1.5px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .mesto-8 {
+    width: 21.561%;
+    height: 24px;
+    margin-left: 34.653%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .vpravo-2 {
+    width: 1.431%;
+    height: 20px;
+    margin-left: 91.275%;
+    margin-top: -9px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.raspisanie .stroka-6 {
+    width: 99.851%;
+    height: 83px;
+    margin-left: 0.074%;
+    margin-top: 17.5px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.raspisanie .dni-9 {
+    width: 3.722%;
+    height: 48px;
+    margin-left: 13.613%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .mesto-9 {
+    width: 23.885%;
+    height: 48px;
+    margin-left: 46.542%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .zapisatsya-33 {
+    width: 5.88%;
+    height: 20px;
+    margin-left: 3.512%;
+    margin-top: 3px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.raspisanie .sport-15 {
+    width: 5.407%;
+    height: 24px;
+    margin-left: 1.788%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .chasy-14 {
+    width: 7.196%;
+    height: 20px;
+    margin-left: 14.834%;
+    margin-top: 1.5px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .trener-13 {
+    width: 4.62%;
+    height: 24px;
+    margin-left: 4.273%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .stroka-7 {
+    width: 99.851%;
+    height: 83px;
+    margin-left: 0.074%;
+    margin-top: -1px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.raspisanie .zapisatsya-34 {
+    width: 5.88%;
+    height: 20px;
+    margin-left: 73.94%;
+    margin-top: 3px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.raspisanie .sport-16 {
+    width: 3.631%;
+    height: 24px;
+    margin-left: 1.788%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .chasy-15 {
+    width: 7.196%;
+    height: 20px;
+    margin-left: 16.61%;
+    margin-top: 1.5px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .trener-14 {
+    width: 5.142%;
+    height: 24px;
+    margin-left: 4.273%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .mesto-10 {
+    width: 21.561%;
+    height: 24px;
+    margin-left: 25.238%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .zapisatsya-35 {
+    width: 5.88%;
+    height: 20px;
+    margin-left: 91.275%;
+    margin-top: 20.5px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.raspisanie .stroka-dnya-7 {
+    height: 24px;
+    margin-top: -11px;
+}
+
+.raspisanie .sport-17 {
+    width: 4.232%;
+    height: 24px;
+    margin-left: 1.788%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .dni-10 {
+    width: 4.972%;
+    height: 24px;
+    margin-left: 7.592%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .trener-15 {
+    width: 5.738%;
+    height: 24px;
+    margin-left: 4.273%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .mesto-11 {
+    width: 9.5%;
+    height: 24px;
+    margin-left: 24.642%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .stroka-dnya-8 {
+    height: 48px;
+    margin-top: 17px;
+}
+
+.raspisanie .mesto-12 {
+    width: 23.885%;
+    height: 48px;
+    margin-left: 63.878%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .zapisatsya-36 {
+    width: 5.88%;
+    height: 20px;
+    margin-left: 3.512%;
+    margin-top: 3.5px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #a1000c;
+}
+
+.raspisanie .stroka-dnya-9 {
+    height: 24px;
+    margin-top: -35.5px;
+}
+
+.raspisanie .sport-18 {
+    width: 5.651%;
+    height: 24px;
+    margin-left: 1.788%;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .dni-11 {
+    width: 4.972%;
+    height: 24px;
+    margin-left: 6.174%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .trener-16 {
+    width: 4.918%;
+    height: 24px;
+    margin-left: 4.273%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.raspisanie .stroka-8 {
+    width: 99.851%;
+    height: 82.5px;
+    margin-left: 0.074%;
+    margin-top: -1px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.raspisanie .tablica-3 {
+    width: 70%;
+    height: 566px;
+    margin-left: 15%;
+    margin-top: 32px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.raspisanie .niz-imya-2 {
+    width: 32.794%;
+    height: 20px;
+    margin-left: 15%;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.raspisanie .niz-info-3 {
+    width: 16.16%;
+    height: 20px;
+    margin-left: 21.741%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.raspisanie .domoy-1 {
+    width: 13.412%;
+    height: 20px;
+    margin-left: 0.952%;
+    margin-top: 6px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.raspisanie .knopka-22 {
+    width: 16.686%;
+    height: 32px;
+    margin-left: 56.569%;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.raspisanie .ryad-sporta-3 {
+    height: 28px;
+    margin-top: 17px;
+}
+
+.raspisanie .sport-19 {
+    width: 11.438%;
+    height: 28px;
+    margin-left: 4.381%;
+    font-family: 'Oswald';
+    font-size: 125%;
+    font-weight: 700;
+    line-height: 28px;
+    color: #161c28;
+}
+
+.raspisanie .chasy-16 {
+    width: 24.889%;
+    height: 20px;
+    margin-left: 55.982%;
+    margin-top: 4px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .zanyatie-4 {
+    width: 95.343%;
+    height: 20px;
+    margin-left: 4.381%;
+    margin-top: 4px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.raspisanie .urok-3 {
+    width: 92.381%;
+    height: 86px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.raspisanie .sport-20 {
+    width: 36.597%;
+    height: 28px;
+    margin-left: 4.381%;
+    font-family: 'Oswald';
+    font-size: 125%;
+    font-weight: 700;
+    line-height: 28px;
+    color: #161c28;
+}
+
+.raspisanie .chasy-17 {
+    width: 24.889%;
+    height: 20px;
+    margin-left: 30.824%;
+    margin-top: 4px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .urok-4 {
+    width: 92.381%;
+    height: 86px;
+    margin-left: 3.81%;
+    margin-top: 8px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.raspisanie .sport-21 {
+    width: 22.41%;
+    height: 28px;
+    margin-left: 4.381%;
+    font-family: 'Oswald';
+    font-size: 125%;
+    font-weight: 700;
+    line-height: 28px;
+    color: #161c28;
+}
+
+.raspisanie .chasy-18 {
+    width: 24.889%;
+    height: 20px;
+    margin-left: 45.01%;
+    margin-top: 4px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .sport-22 {
+    width: 14.284%;
+    height: 28px;
+    margin-left: 4.381%;
+    font-family: 'Oswald';
+    font-size: 125%;
+    font-weight: 700;
+    line-height: 28px;
+    color: #161c28;
+}
+
+.raspisanie .chasy-19 {
+    width: 24.889%;
+    height: 20px;
+    margin-left: 53.137%;
+    margin-top: 4px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .sport-23 {
+    width: 17.24%;
+    height: 28px;
+    margin-left: 4.381%;
+    font-family: 'Oswald';
+    font-size: 125%;
+    font-weight: 700;
+    line-height: 28px;
+    color: #161c28;
+}
+
+.raspisanie .chasy-20 {
+    width: 24.889%;
+    height: 20px;
+    margin-left: 50.18%;
+    margin-top: 4px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .sport-24 {
+    width: 23.724%;
+    height: 28px;
+    margin-left: 4.381%;
+    font-family: 'Oswald';
+    font-size: 125%;
+    font-weight: 700;
+    line-height: 28px;
+    color: #161c28;
+}
+
+.raspisanie .chasy-21 {
+    width: 24.889%;
+    height: 20px;
+    margin-left: 43.696%;
+    margin-top: 4px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.raspisanie .k-zapisi-2 {
+    width: 47.464%;
+    height: 20px;
+    margin-left: 26.268%;
+    margin-top: 14px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Запись в секцию */
+
+.zapis .ryad-formy {
+    height: 610px;
+    margin-top: 64px;
+}
+
+.zapis .zag-formy {
+    width: 95.551%;
+    height: 68px;
+    margin-left: 4.282%;
+    margin-top: 33px;
+    font-family: 'Oswald';
+    font-size: 400%;
+    font-weight: 700;
+    line-height: 68px;
+    color: #161c28;
+}
+
+.zapis .sovet-2 {
+    width: 95.551%;
+    height: 48px;
+    margin-left: 4.282%;
+    margin-top: 4px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.zapis .zayavka-3 {
+    width: 61.84%;
+    height: 20px;
+    margin-left: 2.271%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #4d2600;
+}
+
+.zapis .pamyatka-2 {
+    width: 91.436%;
+    height: 52px;
+    margin-left: 4.282%;
+    margin-top: 24px;
+    background-color: #ffede3;
+    border-radius: 4px;
+}
+
+.zapis .podpis-sport-1 {
+    width: 95.551%;
+    height: 20px;
+    margin-left: 4.282%;
+    margin-top: 24px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.zapis .spisok-1 {
+    width: 94.5%;
+    height: 24px;
+    margin-left: 2.412%;
+    margin-top: 13px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.zapis .vniz-1 {
+    position: relative;
+    z-index: 2;
+    width: 5%;
+    height: 24px;
+    margin-left: 94%;
+    margin-top: -24px;
+    background-color: #f9f9ff;
+    background-image: url(images/icon15.svg);
+    background-size: 10px 5px;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.zapis .pole-sporta-1 {
+    width: 91.436%;
+    height: 50px;
+    margin-left: 4.282%;
+    margin-top: 4px;
+    background-color: #f9f9ff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #717786;
+}
+
+.zapis .fio {
+    width: 46.691%;
+    height: 20px;
+    margin-left: 4.282%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.zapis .vozrast-podpis {
+    width: 46.691%;
+    height: 20px;
+    margin-left: 0.066%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.zapis .ryad-poley {
+    height: 51px;
+    margin-top: 4px;
+}
+
+.zapis .pole-fio-1 {
+    width: 94.182%;
+    height: 21px;
+    margin-left: 4.937%;
+    margin-top: 15px;
+    font-size: 100%;
+    line-height: 21px;
+    color: #6b7280;
+}
+
+.zapis .pole-1 {
+    width: 44.68%;
+    height: 51px;
+    margin-left: 4.282%;
+    background-color: #f9f9ff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #717786;
+}
+
+.zapis .pole-2 {
+    width: 44.68%;
+    height: 51px;
+    margin-left: 2.076%;
+    background-color: #f9f9ff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #717786;
+}
+
+.zapis .pole-tel-1 {
+    width: 94.182%;
+    height: 16px;
+    margin-left: 4.937%;
+    margin-top: 15px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 16px;
+    color: #6b7280;
+}
+
+.zapis .pole-telefona-1 {
+    width: 44.68%;
+    height: 47px;
+    margin-left: 2.076%;
+    background-color: #f9f9ff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #717786;
+}
+
+.zapis .otpravit-1 {
+    width: 34.757%;
+    height: 20px;
+    margin-left: 32.622%;
+    margin-top: 16px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.zapis .otpravka {
+    width: 91.436%;
+    height: 52px;
+    margin-left: 4.282%;
+    margin-top: 16px;
+    background-color: #a1000c;
+    border-radius: 4px;
+}
+
+.zapis .forma {
+    width: 40.139%;
+    height: 610px;
+    margin-left: 15%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.zapis .priem-2 {
+    width: 91.759%;
+    height: 40px;
+    margin-left: 6.096%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.zapis .nomer-2 {
+    width: 91.759%;
+    height: 20px;
+    margin-left: 6.096%;
+    margin-top: 16px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.zapis .adres-shkoly {
+    width: 91.759%;
+    height: 20px;
+    margin-left: 6.096%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #414754;
+}
+
+.zapis .blok-priema-4 {
+    width: 28.194%;
+    height: 228px;
+    margin-left: 1.667%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.zapis .niz-info-4 {
+    width: 16.16%;
+    height: 20px;
+    margin-left: 28.598%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.zapis .podval-9 {
+    height: 85px;
+    margin-top: 147px;
+    background-color: #161c28;
+    box-shadow: inset 0 1px rgba(113,119,134,0.2);
+}
+
+.zapis .nazad {
+    width: 10.633%;
+    height: 20px;
+    margin-left: 0.952%;
+    margin-top: 2px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.zapis .forma-mob {
+    width: 28.628%;
+    height: 24px;
+    margin-left: 48.638%;
+    font-family: 'Oswald';
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #f9f9ff;
+}
+
+.zapis .zayavka-4 {
+    width: 41.207%;
+    height: 20px;
+    margin-left: 4.124%;
+    margin-top: 16px;
+    font-size: 87.5%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #4d2600;
+}
+
+.zapis .pamyatka-3 {
+    width: 92.381%;
+    height: 52px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    background-color: #ffede3;
+    border-radius: 4px;
+}
+
+.zapis .podpis-sport-2 {
+    width: 96.19%;
+    height: 20px;
+    margin-left: 3.81%;
+    margin-top: 16px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.zapis .spisok-2 {
+    width: 92%;
+    height: 24px;
+    margin-left: 4.381%;
+    margin-top: 13px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.zapis .vniz-2 {
+    position: relative;
+    z-index: 2;
+    width: 8%;
+    height: 24px;
+    margin-left: 91%;
+    margin-top: -24px;
+    background-color: #f9f9ff;
+    background-image: url(images/icon15.svg);
+    background-size: 10px 5px;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.zapis .pole-sporta-2 {
+    width: 92.381%;
+    height: 50px;
+    margin-left: 3.81%;
+    margin-top: 4px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #717786;
+}
+
+.zapis .pole-fio-2 {
+    width: 95.343%;
+    height: 21px;
+    margin-left: 4.381%;
+    margin-top: 15px;
+    font-size: 100%;
+    line-height: 21px;
+    color: #6b7280;
+}
+
+.zapis .pole-3 {
+    width: 92.381%;
+    height: 51px;
+    margin-left: 3.81%;
+    margin-top: 4px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #717786;
+}
+
+.zapis .pole-tel-2 {
+    width: 95.343%;
+    height: 16px;
+    margin-left: 4.381%;
+    margin-top: 15px;
+    font-family: 'PT Mono';
+    font-size: 87.5%;
+    line-height: 16px;
+    color: #6b7280;
+}
+
+.zapis .pole-telefona-2 {
+    width: 92.381%;
+    height: 47px;
+    margin-left: 3.81%;
+    margin-top: 4px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #717786;
+}
+
+.zapis .otpravit-2 {
+    width: 30.843%;
+    height: 20px;
+    margin-left: 34.579%;
+    margin-top: 14px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.zapis .podval-7 {
+    height: 92px;
+    margin-top: 278px;
+    background-color: #161c28;
+}
+
+/* Сведения и документы */
+
+.dokumenty .zag-doki {
+    width: 73.15%;
+    height: 136px;
+    margin-left: 15%;
+    margin-top: 64px;
+    font-family: 'Oswald';
+    font-size: 400%;
+    font-weight: 700;
+    line-height: 68px;
+    color: #161c28;
+}
+
+.dokumenty .zag-karta {
+    width: 29.546%;
+    height: 43px;
+    margin-left: 2.455%;
+    margin-top: 34px;
+    font-family: 'Oswald';
+    font-size: 218.75%;
+    font-weight: 700;
+    line-height: 43px;
+    color: #000000;
+}
+
+.dokumenty .ryad-karty-1 {
+    height: 74px;
+    margin-top: 6px;
+}
+
+.dokumenty .karta-glav-1 {
+    width: 26.771%;
+    height: 20px;
+    margin-left: 7.002%;
+    margin-top: 17px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-1 {
+    width: 18.065%;
+    height: 74px;
+    margin-left: 2.455%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .karta-shkola-1 {
+    width: 30.066%;
+    height: 40px;
+    margin-left: 7.002%;
+    margin-top: 17px;
+    font-size: 87.5%;
+    line-height: 40px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-2 {
+    width: 18.065%;
+    height: 74px;
+    margin-left: 1.19%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .karta-sekcii-1 {
+    width: 25.535%;
+    height: 20px;
+    margin-left: 7.002%;
+    margin-top: 17px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.dokumenty .karta-grafik-1 {
+    width: 36.656%;
+    height: 20px;
+    margin-left: 7.002%;
+    margin-top: 17px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-3 {
+    width: 18.065%;
+    height: 74px;
+    margin-left: 1.235%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .karta-zapis-1 {
+    width: 49.495%;
+    height: 20px;
+    margin-left: 7.002%;
+    margin-top: 17px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-4 {
+    width: 18.065%;
+    height: 74px;
+    margin-left: 1.205%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .ryad-karty-2 {
+    height: 74px;
+    margin-top: 16px;
+}
+
+.dokumenty .karta-nagrady-1 {
+    width: 37.479%;
+    height: 20px;
+    margin-left: 7.002%;
+    margin-top: 17px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-5 {
+    width: 18.065%;
+    height: 74px;
+    margin-left: 7.44%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .karta-novosti-1 {
+    width: 27.595%;
+    height: 20px;
+    margin-left: 7.002%;
+    margin-top: 17px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-6 {
+    width: 18.065%;
+    height: 74px;
+    margin-left: 3.661%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .karta-kontakty-1 {
+    width: 30.478%;
+    height: 20px;
+    margin-left: 7.002%;
+    margin-top: 17px;
+    font-size: 87.5%;
+    line-height: 20px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-7 {
+    width: 18.065%;
+    height: 74px;
+    margin-left: 4.926%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .karta-info {
+    width: 74.458%;
+    height: 40px;
+    margin-left: 7.002%;
+    margin-top: 17px;
+    font-size: 87.5%;
+    line-height: 40px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-8 {
+    width: 18.065%;
+    height: 74px;
+    margin-left: 4.405%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .karta-1 {
+    width: 70%;
+    height: 280px;
+    margin-left: 15%;
+    margin-top: 32px;
+    background-color: #f1f3ff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .ryad-dok {
+    height: 292px;
+    margin-top: 32px;
+}
+
+.dokumenty .zag-svedeniya {
+    width: 93.986%;
+    height: 34px;
+    margin-left: 5.03%;
+    margin-top: 33px;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.dokumenty .polnoe-imya {
+    width: 93.986%;
+    height: 24px;
+    margin-left: 5.03%;
+    margin-top: 16px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.dokumenty .god {
+    width: 93.986%;
+    height: 24px;
+    margin-left: 5.03%;
+    margin-top: 8px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.dokumenty .ploshadki {
+    width: 93.986%;
+    height: 24px;
+    margin-left: 5.03%;
+    margin-top: 20px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.dokumenty .dannye {
+    width: 34.167%;
+    height: 292px;
+    margin-left: 15%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .ustav {
+    width: 34.082%;
+    height: 24px;
+    margin-left: 5.03%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.dokumenty .pdf-1 {
+    width: 17.523%;
+    height: 24px;
+    margin-left: 36.859%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.dokumenty .pravila {
+    width: 37.79%;
+    height: 24px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.dokumenty .pdf-2 {
+    width: 19.483%;
+    height: 24px;
+    margin-left: 41.086%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.dokumenty .stroka-dok-1 {
+    width: 89.939%;
+    height: 41px;
+    margin-left: 5.03%;
+    margin-top: 8px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.dokumenty .stroka-dok-2 {
+    width: 89.939%;
+    height: 41px;
+    margin-left: 5.03%;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.dokumenty .osnashenie {
+    width: 49.604%;
+    height: 24px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.dokumenty .k-shkole {
+    width: 38.992%;
+    height: 24px;
+    margin-left: 11.405%;
+    font-size: 100%;
+    line-height: 24px;
+    color: #a1000c;
+}
+
+.dokumenty .stroka-dok-3 {
+    width: 89.939%;
+    height: 41px;
+    margin-left: 5.03%;
+    margin-top: -41px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.dokumenty .dok-blok-1 {
+    width: 34.167%;
+    height: 292px;
+    margin-left: 1.667%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .foto-trenerov {
+    height: 252.917px;
+    background-image: url(images/photo9.png);
+    background-repeat: no-repeat;
+    background-size: 131.713% 118.616%;
+    background-position: 50.649% 27.6%;
+}
+
+.dokumenty .ramka-3 {
+    width: 30.109%;
+    height: 252.917px;
+    margin-left: 2.455%;
+    margin-top: 32.995px;
+    border-radius: 8px;
+}
+
+.dokumenty .zag-sostav {
+    width: 65.055%;
+    height: 34px;
+    margin-left: 34.945%;
+    margin-top: -171.458px;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.dokumenty .sostav {
+    width: 65.055%;
+    height: 48px;
+    margin-left: 34.945%;
+    margin-top: 8px;
+    font-size: 100%;
+    line-height: 24px;
+    color: #414754;
+}
+
+.dokumenty .blok-trenerov {
+    width: 70%;
+    height: 318.906px;
+    margin-left: 15%;
+    margin-top: 32px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .domoy-2 {
+    width: 4.223%;
+    height: 20px;
+    margin-left: 40.047%;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.dokumenty .domoy-3 {
+    width: 19.307%;
+    height: 20px;
+    margin-left: 0.952%;
+    margin-top: 2px;
+    font-size: 93.75%;
+    font-weight: 700;
+    line-height: 20px;
+    color: #f9f9ff;
+}
+
+.dokumenty .razdely-2 {
+    width: 35.557%;
+    height: 24px;
+    margin-left: 33.333%;
+    font-family: 'Oswald';
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #f9f9ff;
+}
+
+.dokumenty .karta-glav-2 {
+    width: 95.343%;
+    height: 24px;
+    margin-left: 4.381%;
+    margin-top: 9px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.dokumenty .karta-shkola-2 {
+    width: 20.565%;
+    height: 24px;
+    margin-left: 4.145%;
+    margin-top: 9px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-9 {
+    width: 99.485%;
+    height: 41px;
+    margin-left: 0.258%;
+    margin-top: 8px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.dokumenty .karta-sekcii-2 {
+    width: 18.394%;
+    height: 24px;
+    margin-left: 4.145%;
+    margin-top: 9px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-10 {
+    width: 99.485%;
+    height: 41px;
+    margin-left: 0.258%;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.dokumenty .karta-trenery {
+    width: 20.86%;
+    height: 24px;
+    margin-left: 4.145%;
+    margin-top: 9px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.dokumenty .karta-grafik-2 {
+    width: 26.531%;
+    height: 24px;
+    margin-left: 4.145%;
+    margin-top: 9px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.dokumenty .karta-zapis-2 {
+    width: 35.871%;
+    height: 24px;
+    margin-left: 4.145%;
+    margin-top: 9px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #a1000c;
+}
+
+.dokumenty .karta-nagrady-2 {
+    width: 34.924%;
+    height: 23px;
+    margin-left: 4.145%;
+    margin-top: 10px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 23px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-11 {
+    width: 99.485%;
+    height: 65px;
+    margin-left: 0.258%;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.dokumenty .karta-novosti-2 {
+    width: 39.255%;
+    height: 27px;
+    margin-left: 4.145%;
+    margin-top: 5px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 27px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-12 {
+    width: 99.485%;
+    height: 37px;
+    margin-left: 0.258%;
+    margin-top: -24px;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.dokumenty .karta-kontakty-2 {
+    width: 35.194%;
+    height: 23px;
+    margin-left: 4.145%;
+    margin-top: 7px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 23px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-13 {
+    width: 99.485%;
+    height: 37px;
+    margin-left: 0.258%;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.dokumenty .karta-doki {
+    width: 28.426%;
+    height: 24px;
+    margin-left: 3.627%;
+    margin-top: 7px;
+    font-size: 100%;
+    font-weight: 700;
+    line-height: 24px;
+    color: #161c28;
+}
+
+.dokumenty .punkt-14 {
+    width: 99.485%;
+    height: 37px;
+    margin-left: 0.515%;
+    box-shadow: inset 0 1px #dde2f3;
+}
+
+.dokumenty .karta-2 {
+    width: 92.381%;
+    height: 412px;
+    margin-left: 3.81%;
+    margin-top: 8px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .zag-razdela {
+    width: 95.343%;
+    height: 34px;
+    margin-left: 4.381%;
+    margin-top: 17px;
+    font-family: 'Oswald';
+    font-size: 175%;
+    font-weight: 600;
+    line-height: 34px;
+    color: #161c28;
+}
+
+.dokumenty .dok-blok-2 {
+    width: 92.381%;
+    height: 124px;
+    margin-left: 3.81%;
+    margin-top: 37px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .trenery-5 {
+    width: 92.381%;
+    height: 116px;
+    margin-left: 3.81%;
+    margin-top: 24px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #dde2f3;
+}
+
+.dokumenty .podval-10 {
+    height: 66px;
+    margin-top: 48px;
+    background-color: #161c28;
+}
+
+/* Адаптив */
+
+@media (max-width: 1690px) {
+    .komp .adres {
+        width: 13.539%;
+        margin-left: 10.8%;
+    }
+    .komp .telefon {
+        width: 9.217%;
+        margin-left: 0.817%;
+    }
+    .komp .znak-info {
+        width: 0.933%;
+        margin-left: 39.485%;
+    }
+    .komp .ssylka-info {
+        width: 14.813%;
+        margin-left: 0.233%;
+    }
+    .komp .logo {
+        width: 2.333%;
+        margin-left: 10.8%;
+    }
+    .komp .shkola {
+        width: 9.883%;
+        margin-left: 0.933%;
+    }
+    .komp .knopka-zapisi {
+        width: 12.521%;
+        margin-left: 52.73%;
+    }
+    .komp .k-sekciyam {
+        width: 3.077%;
+        margin-left: 34.654%;
+    }
+    .komp .k-raspisaniyu {
+        width: 4.791%;
+        margin-left: 1.167%;
+    }
+    .komp .o-shkole {
+        width: 3.565%;
+        margin-left: 1.167%;
+    }
+    .komp .k-nagradam {
+        width: 5.054%;
+        margin-left: 1.167%;
+    }
+    .komp .k-novostyam {
+        width: 3.484%;
+        margin-left: 1.167%;
+    }
+    .komp .k-kontaktam {
+        width: 3.989%;
+        margin-left: 1.167%;
+    }
+    .komp .rayon {
+        width: 13.497%;
+        margin-left: 14.067%;
+    }
+    .komp .osnovanie {
+        width: 39.989%;
+        margin-left: 10.8%;
+    }
+    .komp .zag-glav {
+        width: 30.845%;
+        margin-left: 10.8%;
+    }
+    .komp .zal {
+        width: 38.267%;
+        margin-left: 50.933%;
+    }
+    .komp .opisanie {
+        width: 35.234%;
+        margin-left: 10.8%;
+    }
+    .komp .vybor {
+        width: 11.9%;
+        margin-left: 10.8%;
+    }
+    .komp .po-vremeni {
+        width: 14.914%;
+        margin-left: 0.933%;
+    }
+    .komp .fakty {
+        width: 38.267%;
+        margin-left: 10.8%;
+    }
+    .komp .shapka-sekciy {
+        width: 78.4%;
+        margin-left: 10.8%;
+    }
+    .komp .kartochka-1 {
+        width: 25.2%;
+        margin-left: 10.8%;
+    }
+    .komp .kartochka-2 {
+        width: 25.2%;
+        margin-left: 1.4%;
+    }
+    .komp .kartochka-3 {
+        width: 25.2%;
+        margin-left: 10.8%;
+    }
+    .komp .kartochka-4 {
+        width: 25.2%;
+        margin-left: 1.4%;
+    }
+    .komp .zag-chasy {
+        width: 20.007%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-2 {
+        width: 9.708%;
+        margin-left: 79.492%;
+    }
+    .komp .mestnoe-1 {
+        width: 19.446%;
+        margin-left: 10.8%;
+    }
+    .komp .tablica-1 {
+        width: 78.4%;
+        margin-left: 10.8%;
+    }
+    .komp .blok-zapisi-1 {
+        width: 31.578%;
+        margin-left: 10.8%;
+    }
+    .komp .dostizheniya {
+        width: 44.956%;
+        margin-left: 1.867%;
+    }
+    .komp .novosti {
+        width: 44.956%;
+        margin-left: 44.244%;
+    }
+    .komp .niz-nazvanie {
+        width: 26.009%;
+        margin-left: 10.8%;
+    }
+    .komp .razdely-1 {
+        width: 26.009%;
+        margin-left: 0.747%;
+    }
+    .komp .blok-info-1 {
+        width: 24.889%;
+        margin-left: 0.747%;
+    }
+    .komp .niz-sekcii-1 {
+        width: 2.858%;
+        margin-left: 37.556%;
+    }
+    .komp .niz-grafik-1 {
+        width: 4.394%;
+        margin-left: 37.556%;
+    }
+    .komp .niz-zapis-1 {
+        width: 6.224%;
+        margin-left: 8.284%;
+    }
+    .komp .niz-adres-1 {
+        width: 26.009%;
+        margin-left: 10.8%;
+    }
+    .komp .niz-shkola {
+        width: 3.251%;
+        margin-left: 0.747%;
+    }
+    .komp .niz-nagrady {
+        width: 4.547%;
+        margin-left: 9.427%;
+    }
+    .komp .niz-novosti {
+        width: 3.192%;
+        margin-left: 37.556%;
+    }
+    .komp .niz-kontakty-1 {
+        width: 3.542%;
+        margin-left: 9.486%;
+    }
+    .komp .niz-tel-1 {
+        width: 26.009%;
+        margin-left: 10.8%;
+    }
+    .komp .otdel {
+        width: 23.555%;
+        margin-left: 10.8%;
+    }
+    .komp .zag-katalog {
+        width: 37.791%;
+        margin-left: 10.8%;
+    }
+    .komp .pro-sekcii {
+        width: 37.463%;
+        margin-left: 10.8%;
+    }
+    .komp .filtr-vse-1 {
+        width: 4.565%;
+        margin-left: 65.774%;
+    }
+    .komp .filtr-borba {
+        width: 8.86%;
+        margin-left: 0.467%;
+    }
+    .komp .filtr-igry {
+        width: 9.068%;
+        margin-left: 0.467%;
+    }
+    .komp .mestnoe-3 {
+        width: 81.928%;
+        margin-left: 10.8%;
+    }
+    .komp .kartochka-6 {
+        width: 25.2%;
+        margin-left: 10.8%;
+    }
+    .komp .kartochka-7 {
+        width: 25.2%;
+        margin-left: 1.4%;
+    }
+    .komp .blok-info-2 {
+        width: 24.889%;
+        margin-left: 0.747%;
+    }
+    .komp .niz-sekcii-2 {
+        width: 2.858%;
+        margin-left: 37.556%;
+    }
+    .komp .knopka-8 {
+        width: 11.861%;
+        margin-left: 53.389%;
+    }
+    .komp .k-sekcii-2 {
+        width: 3.077%;
+        margin-left: 34.984%;
+    }
+    .komp .ramka-1 {
+        width: 38.267%;
+        margin-left: 50.933%;
+    }
+    .komp .vse-sekcii {
+        width: 39.989%;
+        margin-left: 10.8%;
+    }
+    .komp .zag-sport {
+        width: 39.989%;
+        margin-left: 10.8%;
+    }
+    .komp .pro-sport-2 {
+        width: 36.22%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-9 {
+        width: 12.795%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-chasy-2 {
+        width: 14.188%;
+        margin-left: 0.933%;
+    }
+    .komp .trenery-1 {
+        width: 44.956%;
+        margin-left: 10.8%;
+    }
+    .komp .mesto-trenirovok {
+        width: 31.578%;
+        margin-left: 1.867%;
+    }
+    .komp .blok-grafika-3 {
+        width: 44.956%;
+        margin-left: 10.8%;
+    }
+    .komp .blok-priema-1 {
+        width: 31.578%;
+        margin-left: 57.622%;
+    }
+    .komp .drugie-sekcii-1 {
+        width: 44.956%;
+        margin-left: 10.8%;
+    }
+    .komp .niz-kontakty-2 {
+        width: 26.009%;
+        margin-left: 0.747%;
+    }
+    .komp .niz-sekcii-3 {
+        width: 2.816%;
+        margin-left: 37.556%;
+    }
+    .komp .niz-grafik-2 {
+        width: 4.394%;
+        margin-left: 9.861%;
+    }
+    .komp .niz-tel-2 {
+        width: 26.009%;
+        margin-left: 9.684%;
+    }
+    .komp .niz-zapis-2 {
+        width: 6.224%;
+        margin-left: 37.556%;
+    }
+    .komp .niz-doki {
+        width: 4.258%;
+        margin-left: 6.453%;
+    }
+    .komp .niz-adres-3 {
+        width: 26.009%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-12 {
+        width: 12.868%;
+        margin-left: 52.383%;
+    }
+    .komp .k-sekcii-4 {
+        width: 3.077%;
+        margin-left: 34.48%;
+    }
+    .komp .pro-sport-4 {
+        width: 36.101%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-13 {
+        width: 13.801%;
+        margin-left: 10.8%;
+    }
+    .komp .trenery-3 {
+        width: 44.956%;
+        margin-left: 10.8%;
+    }
+    .komp .blok-grafika-5 {
+        width: 44.956%;
+        margin-left: 10.8%;
+    }
+    .komp .blok-priema-3 {
+        width: 31.578%;
+        margin-left: 57.622%;
+    }
+    .komp .drugie-sekcii-2 {
+        width: 44.956%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-14 {
+        width: 12.473%;
+        margin-left: 52.777%;
+    }
+    .komp .k-sekcii-5 {
+        width: 3.077%;
+        margin-left: 34.678%;
+    }
+    .komp .foto-sambo-4 {
+        width: 38.267%;
+        margin-left: 50.933%;
+    }
+    .komp .knopka-15 {
+        width: 13.407%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-16 {
+        width: 13.847%;
+        margin-left: 51.404%;
+    }
+    .komp .k-sekcii-6 {
+        width: 3.077%;
+        margin-left: 33.991%;
+    }
+    .komp .pro-sport-6 {
+        width: 37.447%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-17 {
+        width: 14.781%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-18 {
+        width: 12.944%;
+        margin-left: 52.307%;
+    }
+    .komp .k-sekcii-7 {
+        width: 3.077%;
+        margin-left: 34.443%;
+    }
+    .komp .pro-sport-7 {
+        width: 37.616%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-19 {
+        width: 13.877%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-20 {
+        width: 14.085%;
+        margin-left: 51.166%;
+    }
+    .komp .k-sekcii-8 {
+        width: 3.077%;
+        margin-left: 33.872%;
+    }
+    .komp .pro-sport-8 {
+        width: 36.638%;
+        margin-left: 10.8%;
+    }
+    .komp .knopka-21 {
+        width: 15.018%;
+        margin-left: 10.8%;
+    }
+    .komp .shapka-grafika {
+        width: 78.4%;
+        margin-left: 10.8%;
+    }
+    .komp .filtr-vse-2 {
+        width: 6.587%;
+        margin-left: 10.8%;
+    }
+    .komp .filtr-1 {
+        width: 3.795%;
+        margin-left: 0.467%;
+    }
+    .komp .filtr-2 {
+        width: 8.324%;
+        margin-left: 0.467%;
+    }
+    .komp .filtr-3 {
+        width: 5.827%;
+        margin-left: 0.467%;
+    }
+    .komp .filtr-4 {
+        width: 4.488%;
+        margin-left: 0.467%;
+    }
+    .komp .filtr-5 {
+        width: 4.94%;
+        margin-left: 0.467%;
+    }
+    .komp .filtr-6 {
+        width: 6.018%;
+        margin-left: 0.467%;
+    }
+    .komp .tablica-3 {
+        width: 78.4%;
+        margin-left: 10.8%;
+    }
+    .komp .niz-imya-2 {
+        width: 36.729%;
+        margin-left: 10.8%;
+    }
+    .komp .niz-info-3 {
+        width: 18.1%;
+        margin-left: 24.35%;
+    }
+    .komp .forma {
+        width: 44.956%;
+        margin-left: 10.8%;
+    }
+    .komp .blok-priema-4 {
+        width: 31.578%;
+        margin-left: 1.867%;
+    }
+    .komp .niz-imya-3 {
+        width: 29.05%;
+        margin-left: 10.8%;
+    }
+    .komp .niz-info-4 {
+        width: 18.1%;
+        margin-left: 32.029%;
+    }
+    .komp .zag-doki {
+        width: 81.928%;
+        margin-left: 10.8%;
+    }
+    .komp .karta-1 {
+        width: 78.4%;
+        margin-left: 10.8%;
+    }
+    .komp .dannye {
+        width: 38.267%;
+        margin-left: 10.8%;
+    }
+    .komp .dok-blok-1 {
+        width: 38.267%;
+        margin-left: 1.867%;
+    }
+    .komp .blok-trenerov {
+        width: 78.4%;
+        margin-left: 10.8%;
+    }
+    .komp .domoy-2 {
+        width: 4.73%;
+        margin-left: 44.853%;
+    }
+}
+
+@media (max-width: 1490px) {
+    .komp .adres {
+        width: 15.957%;
+        margin-left: 3.8%;
+    }
+    .komp .telefon {
+        width: 10.863%;
+        margin-left: 0.963%;
+    }
+    .komp .znak-info {
+        width: 1.1%;
+        margin-left: 46.536%;
+    }
+    .komp .ssylka-info {
+        width: 17.458%;
+        margin-left: 0.275%;
+    }
+    .komp .logo {
+        width: 2.75%;
+        margin-left: 3.8%;
+    }
+    .komp .shkola {
+        width: 11.648%;
+        margin-left: 1.1%;
+    }
+    .komp .knopka-zapisi {
+        width: 14.756%;
+        margin-left: 62.146%;
+    }
+    .komp .k-sekciyam {
+        width: 3.627%;
+        margin-left: 31.914%;
+    }
+    .komp .k-raspisaniyu {
+        width: 5.646%;
+        margin-left: 1.375%;
+    }
+    .komp .o-shkole {
+        width: 4.201%;
+        margin-left: 1.375%;
+    }
+    .komp .k-nagradam {
+        width: 5.956%;
+        margin-left: 1.375%;
+    }
+    .komp .k-novostyam {
+        width: 4.106%;
+        margin-left: 1.375%;
+    }
+    .komp .k-kontaktam {
+        width: 4.702%;
+        margin-left: 1.375%;
+    }
+    .komp .rayon {
+        width: 15.908%;
+        margin-left: 7.65%;
+    }
+    .komp .osnovanie {
+        width: 47.13%;
+        margin-left: 3.8%;
+    }
+    .komp .zag-glav {
+        width: 36.353%;
+        margin-left: 3.8%;
+    }
+    .komp .zal {
+        width: 45.1%;
+        margin-left: 51.1%;
+    }
+    .komp .opisanie {
+        width: 41.526%;
+        margin-left: 3.8%;
+    }
+    .komp .vybor {
+        width: 14.025%;
+        margin-left: 3.8%;
+    }
+    .komp .po-vremeni {
+        width: 17.577%;
+        margin-left: 1.1%;
+    }
+    .komp .fakty {
+        width: 45.1%;
+        margin-left: 3.8%;
+    }
+    .komp .shapka-sekciy {
+        width: 92.4%;
+        margin-left: 3.8%;
+    }
+    .komp .kartochka-1 {
+        width: 29.7%;
+        margin-left: 3.8%;
+    }
+    .komp .kartochka-2 {
+        width: 29.7%;
+        margin-left: 1.65%;
+    }
+    .komp .kartochka-3 {
+        width: 29.7%;
+        margin-left: 3.8%;
+    }
+    .komp .kartochka-4 {
+        width: 29.7%;
+        margin-left: 1.65%;
+    }
+    .komp .zag-chasy {
+        width: 23.579%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-2 {
+        width: 11.441%;
+        margin-left: 84.759%;
+    }
+    .komp .mestnoe-1 {
+        width: 22.918%;
+        margin-left: 3.8%;
+    }
+    .komp .tablica-1 {
+        width: 92.4%;
+        margin-left: 3.8%;
+    }
+    .komp .blok-zapisi-1 {
+        width: 37.217%;
+        margin-left: 3.8%;
+    }
+    .komp .dostizheniya {
+        width: 52.983%;
+        margin-left: 2.2%;
+    }
+    .komp .novosti {
+        width: 52.983%;
+        margin-left: 43.217%;
+    }
+    .komp .niz-nazvanie {
+        width: 30.653%;
+        margin-left: 3.8%;
+    }
+    .komp .razdely-1 {
+        width: 30.653%;
+        margin-left: 0.88%;
+    }
+    .komp .blok-info-1 {
+        width: 29.333%;
+        margin-left: 0.88%;
+    }
+    .komp .niz-sekcii-1 {
+        width: 3.369%;
+        margin-left: 35.333%;
+    }
+    .komp .niz-grafik-1 {
+        width: 5.179%;
+        margin-left: 35.333%;
+    }
+    .komp .niz-zapis-1 {
+        width: 7.336%;
+        margin-left: 9.763%;
+    }
+    .komp .niz-adres-1 {
+        width: 30.653%;
+        margin-left: 3.8%;
+    }
+    .komp .niz-shkola {
+        width: 3.831%;
+        margin-left: 0.88%;
+    }
+    .komp .niz-nagrady {
+        width: 5.359%;
+        margin-left: 11.11%;
+    }
+    .komp .niz-novosti {
+        width: 3.762%;
+        margin-left: 35.333%;
+    }
+    .komp .niz-kontakty-1 {
+        width: 4.175%;
+        margin-left: 11.18%;
+    }
+    .komp .niz-tel-1 {
+        width: 30.653%;
+        margin-left: 3.8%;
+    }
+    .komp .otdel {
+        width: 27.761%;
+        margin-left: 3.8%;
+    }
+    .komp .zag-katalog {
+        width: 44.54%;
+        margin-left: 3.8%;
+    }
+    .komp .pro-sekcii {
+        width: 44.152%;
+        margin-left: 3.8%;
+    }
+    .komp .filtr-vse-1 {
+        width: 5.38%;
+        margin-left: 68.591%;
+    }
+    .komp .filtr-borba {
+        width: 10.442%;
+        margin-left: 0.55%;
+    }
+    .komp .filtr-igry {
+        width: 10.687%;
+        margin-left: 0.55%;
+    }
+    .komp .mestnoe-3 {
+        width: 92.4%;
+        margin-left: 3.8%;
+    }
+    .komp .kartochka-6 {
+        width: 29.7%;
+        margin-left: 3.8%;
+    }
+    .komp .kartochka-7 {
+        width: 29.7%;
+        margin-left: 1.65%;
+    }
+    .komp .blok-info-2 {
+        width: 29.333%;
+        margin-left: 0.88%;
+    }
+    .komp .niz-sekcii-2 {
+        width: 3.369%;
+        margin-left: 35.333%;
+    }
+    .komp .knopka-8 {
+        width: 13.98%;
+        margin-left: 62.923%;
+    }
+    .komp .k-sekcii-2 {
+        width: 3.627%;
+        margin-left: 32.302%;
+    }
+    .komp .ramka-1 {
+        width: 45.1%;
+        margin-left: 51.1%;
+    }
+    .komp .vse-sekcii {
+        width: 47.13%;
+        margin-left: 3.8%;
+    }
+    .komp .zag-sport {
+        width: 47.13%;
+        margin-left: 3.8%;
+    }
+    .komp .pro-sport-2 {
+        width: 42.687%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-9 {
+        width: 15.08%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-chasy-2 {
+        width: 16.722%;
+        margin-left: 1.1%;
+    }
+    .komp .trenery-1 {
+        width: 52.983%;
+        margin-left: 3.8%;
+    }
+    .komp .mesto-trenirovok {
+        width: 37.217%;
+        margin-left: 2.2%;
+    }
+    .komp .blok-grafika-3 {
+        width: 52.983%;
+        margin-left: 3.8%;
+    }
+    .komp .blok-priema-1 {
+        width: 37.217%;
+        margin-left: 58.983%;
+    }
+    .komp .drugie-sekcii-1 {
+        width: 52.983%;
+        margin-left: 3.8%;
+    }
+    .komp .niz-kontakty-2 {
+        width: 30.653%;
+        margin-left: 0.88%;
+    }
+    .komp .niz-sekcii-3 {
+        width: 3.319%;
+        margin-left: 35.333%;
+    }
+    .komp .niz-grafik-2 {
+        width: 5.179%;
+        margin-left: 11.622%;
+    }
+    .komp .niz-tel-2 {
+        width: 30.653%;
+        margin-left: 11.413%;
+    }
+    .komp .niz-zapis-2 {
+        width: 7.336%;
+        margin-left: 35.333%;
+    }
+    .komp .niz-doki {
+        width: 5.019%;
+        margin-left: 7.606%;
+    }
+    .komp .niz-adres-3 {
+        width: 30.653%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-12 {
+        width: 15.166%;
+        margin-left: 61.737%;
+    }
+    .komp .k-sekcii-4 {
+        width: 3.627%;
+        margin-left: 31.709%;
+    }
+    .komp .pro-sport-4 {
+        width: 42.547%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-13 {
+        width: 16.266%;
+        margin-left: 3.8%;
+    }
+    .komp .trenery-3 {
+        width: 52.983%;
+        margin-left: 3.8%;
+    }
+    .komp .blok-grafika-5 {
+        width: 52.983%;
+        margin-left: 3.8%;
+    }
+    .komp .blok-priema-3 {
+        width: 37.217%;
+        margin-left: 58.983%;
+    }
+    .komp .drugie-sekcii-2 {
+        width: 52.983%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-14 {
+        width: 14.701%;
+        margin-left: 62.202%;
+    }
+    .komp .k-sekcii-5 {
+        width: 3.627%;
+        margin-left: 31.941%;
+    }
+    .komp .foto-sambo-4 {
+        width: 45.1%;
+        margin-left: 51.1%;
+    }
+    .komp .knopka-15 {
+        width: 15.801%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-16 {
+        width: 16.319%;
+        margin-left: 60.584%;
+    }
+    .komp .k-sekcii-6 {
+        width: 3.627%;
+        margin-left: 31.133%;
+    }
+    .komp .pro-sport-6 {
+        width: 44.134%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-17 {
+        width: 17.42%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-18 {
+        width: 15.255%;
+        margin-left: 61.647%;
+    }
+    .komp .k-sekcii-7 {
+        width: 3.627%;
+        margin-left: 31.664%;
+    }
+    .komp .pro-sport-7 {
+        width: 44.333%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-19 {
+        width: 16.355%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-20 {
+        width: 16.6%;
+        margin-left: 60.303%;
+    }
+    .komp .k-sekcii-8 {
+        width: 3.627%;
+        margin-left: 30.992%;
+    }
+    .komp .pro-sport-8 {
+        width: 43.18%;
+        margin-left: 3.8%;
+    }
+    .komp .knopka-21 {
+        width: 17.7%;
+        margin-left: 3.8%;
+    }
+    .komp .shapka-grafika {
+        width: 92.4%;
+        margin-left: 3.8%;
+    }
+    .komp .filtr-vse-2 {
+        width: 7.763%;
+        margin-left: 3.8%;
+    }
+    .komp .filtr-1 {
+        width: 4.472%;
+        margin-left: 0.55%;
+    }
+    .komp .filtr-2 {
+        width: 9.81%;
+        margin-left: 0.55%;
+    }
+    .komp .filtr-3 {
+        width: 6.867%;
+        margin-left: 0.55%;
+    }
+    .komp .filtr-4 {
+        width: 5.29%;
+        margin-left: 0.55%;
+    }
+    .komp .filtr-5 {
+        width: 5.822%;
+        margin-left: 0.55%;
+    }
+    .komp .filtr-6 {
+        width: 7.092%;
+        margin-left: 0.55%;
+    }
+    .komp .tablica-3 {
+        width: 92.4%;
+        margin-left: 3.8%;
+    }
+    .komp .niz-imya-2 {
+        width: 43.288%;
+        margin-left: 3.8%;
+    }
+    .komp .niz-info-3 {
+        width: 21.332%;
+        margin-left: 28.699%;
+    }
+    .komp .forma {
+        width: 52.983%;
+        margin-left: 3.8%;
+    }
+    .komp .blok-priema-4 {
+        width: 37.217%;
+        margin-left: 2.2%;
+    }
+    .komp .niz-imya-3 {
+        width: 34.238%;
+        margin-left: 3.8%;
+    }
+    .komp .niz-info-4 {
+        width: 21.332%;
+        margin-left: 37.749%;
+    }
+    .komp .zag-doki {
+        width: 92.4%;
+        margin-left: 3.8%;
+    }
+    .komp .karta-1 {
+        width: 92.4%;
+        margin-left: 3.8%;
+    }
+    .komp .dannye {
+        width: 45.1%;
+        margin-left: 3.8%;
+    }
+    .komp .dok-blok-1 {
+        width: 45.1%;
+        margin-left: 2.2%;
+    }
+    .komp .blok-trenerov {
+        width: 92.4%;
+        margin-left: 3.8%;
+    }
+    .komp .domoy-2 {
+        width: 5.575%;
+        margin-left: 52.862%;
+    }
+}
+
+@media (max-width: 1880px) {
+    body {
+        font-size: 15.125px;
+    }
+}
+
+@media (max-width: 1800px) {
+    body {
+        font-size: 14.458px;
+    }
+}
+
+@media (max-width: 1720px) {
+    body {
+        font-size: 13.792px;
+    }
+}
+
+@media (max-width: 1640px) {
+    body {
+        font-size: 14.7px;
+    }
+}
+
+@media (max-width: 1560px) {
+    body {
+        font-size: 13.953px;
+    }
+}
+
+@media (max-width: 1480px) {
+    body {
+        font-size: 15.565px;
+    }
+}
+
+@media (max-width: 1400px) {
+    body {
+        font-size: 14.685px;
+    }
+}
+
+@media (max-width: 1320px) {
+    body {
+        font-size: 13.805px;
+    }
+}
+
+@media (max-width: 1240px) {
+    body {
+        font-size: 12.925px;
+    }
+}
+
+@media (max-width: 1160px) {
+    body {
+        font-size: 12.045px;
+    }
+}
+
+@media (max-width: 1080px) {
+    body {
+        font-size: 11.165px;
+    }
+}
+
+@media (max-width: 1000px) {
+    body {
+        font-size: 10.285px;
+    }
+}
+
+@media (max-width: 920px) {
+    body {
+        font-size: 9.405px;
+    }
+}
+
+@media (max-width: 840px) {
+    body {
+        font-size: 8.525px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    .komp {
+        display: none;
+    }
+
+    .mobil {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 415px) {
+    body {
+        font-size: 15.2px;
+    }
+}
+
+@media (max-width: 395px) {
+    body {
+        font-size: 14.438px;
+    }
+}
+
+@media (max-width: 375px) {
+    body {
+        font-size: 13.676px;
+    }
+}
+
+@media (max-width: 355px) {
+    body {
+        font-size: 12.914px;
+    }
+}
+
+@media (max-width: 335px) {
+    body {
+        font-size: 12.152px;
+    }
+}
+
+@media (max-width: 315px) {
+    body {
+        font-size: 11.39px;
+    }
+}
+
+@media (max-width: 295px) {
+    body {
+        font-size: 10.629px;
+    }
+}
+
